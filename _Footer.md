@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>MikroTik Wiki</b> - Documentação de Redes e Automação<br>
-  Criado por <a href="https://soarespaullo.github.io">Paulo Soares</a> • 2024 - Atualmente
+  Criado por <a href="https://soarespaullo.github.io">Paulo Soares</a> • 2026 - Atualmente
 </p>
 
 <p align="center">
