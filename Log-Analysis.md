@@ -45,11 +45,12 @@ Se você deseja monitorar apenas eventos de **PPPoE** e **Scripts**:
 Você pode criar um script que monitora o log e te avisa no Telegram quando algo específico acontece.
 
 **Exemplo de lógica para o Terminal:**
-```mikrotik
+```
 :foreach i in=[/log find message~"login failure"] do={
     :local logMsg [/log get $i message]
     /tool fetch url="[https://api.telegram.org/bot](https://api.telegram.org/bot)<TOKEN>/sendMessage?chat_id=<ID>&text=Tentativa de Invasao: $logMsg" keep-result=no check-certificate=no
 }
+```
 
 ## 💾 Salvando Logs no Disco
 
@@ -63,6 +64,6 @@ Para evitar perder o histórico após uma queda de energia:
 
 4. Em **Rules**, altere a `Action` do tópico desejado de `memory` para `disk`.
 
-##💡 Dica de Especialista: O Prefixo
+## 💡 Dica de Especialista: O Prefixo
 
 Ao criar scripts, use o comando `:log info "TEXTO"` ou `:log error "TEXTO"`. Isso facilita muito a filtragem na Wiki ou no Terminal para saber se sua automação está funcionando corretamente.
