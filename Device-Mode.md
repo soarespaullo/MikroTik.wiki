@@ -59,3 +59,11 @@ Verifica se a tua versão do **RouterOS é a v7.13** ou superior. Em versões mu
 **"Premir o botão vai apagar as minhas configurações?"**
 
 **NÃO**. Durante a janela de 5 minutos do comando update, o clique no botão serve apenas como uma "assinatura física". O router apenas reinicia; as tuas configurações de IP, Firewall e NAT permanecerão intactas.
+
+### 📑 Exemplo de Script Funcional (Após Libertação)
+
+Uma vez ativo o `fetch`, podes usar scripts como este para testar a comunicação com a API do Telegram:
+
+```
+/tool fetch url="https://api.telegram.org/TOKEN/sendMessage?chat_id=CHAT_ID&text=Teste+Wiki!" keep-result=no check-certificate=no
+```
