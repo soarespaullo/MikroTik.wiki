@@ -5,6 +5,7 @@ Os logs são os "olhos" do administrador de rede. No MikroTik, quase todos os ev
 ---
 
 ## 🔍 Onde Visualizar os Logs
+
 No Winbox, acesse a janela **Log** no menu lateral esquerdo. Por padrão, o RouterOS armazena os logs na memória RAM (eles são apagados se o roteador for reiniciado).
 
 ---
@@ -40,6 +41,7 @@ Se você deseja monitorar apenas eventos de **PPPoE** e **Scripts**:
 ---
 
 ## 🤖 Enviando Logs para o Telegram via Script
+
 Você pode criar um script que monitora o log e te avisa no Telegram quando algo específico acontece.
 
 **Exemplo de lógica para o Terminal:**
@@ -48,3 +50,19 @@ Você pode criar um script que monitora o log e te avisa no Telegram quando algo
     :local logMsg [/log get $i message]
     /tool fetch url="[https://api.telegram.org/bot](https://api.telegram.org/bot)<TOKEN>/sendMessage?chat_id=<ID>&text=Tentativa de Invasao: $logMsg" keep-result=no check-certificate=no
 }
+
+## 💾 Salvando Logs no Disco
+
+Para evitar perder o histórico após uma queda de energia:
+
+1. Vá em **System > Logging > Actions**.
+
+2. Clique duas vezes em `disk`.
+
+3. Defina `File Name` (ex: `log-file`).
+
+4. Em **Rules**, altere a `Action` do tópico desejado de `memory` para `disk`.
+
+##💡 Dica de Especialista: O Prefixo
+
+Ao criar scripts, use o comando `:log info "TEXTO"` ou `:log error "TEXTO"`. Isso facilita muito a filtragem na Wiki ou no Terminal para saber se sua automação está funcionando corretamente.
