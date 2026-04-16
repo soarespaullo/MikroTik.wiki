@@ -33,7 +33,7 @@ Guias para resolver erros específicos do RouterOS, análise de logs e procedime
 ---
 
 > [!TIP]
-> **Dica de Início:** Se acabou de instalar um script e ele não funciona (erro de permissão), verifique primeiro a página sobre o [Device Mode](./docs/device-mode.md).
+> **Dica de Início:** Se acabou de instalar um script e ele não funciona (erro de permissão), verifique primeiro a página sobre o [Device Mode](https://github.com/soarespaullo/MikroTik/wiki/Device-Mode).
 
 ---
 *Wiki em constante atualização. Sinta-se à vontade para sugerir melhorias via Issues.*
