@@ -108,10 +108,10 @@ Quando você estiver fora da sua rede e precisar acessar o Winbox:
 💡 Dica de Ouro
 ---------------
 
-Você pode automatizar essas batidas criando um arquivo `.bat` no Windows ou um atalho no celular que abre essas duas URLs em sequência. Assim, com um clique, você "abre o cofre" do seu MikroTik.
+Você pode automatizar essas batidas criando um arquivo `.bat` no Windows ou um atalho no celular que abre essas duas URLs em sequência. Assim, com um clique, você "**abre o cofre**" do seu MikroTik.
 
 * * * * *
 
 > [!TIP] 
 >
-> **Segurança:** O Port Knocking é excelente porque não consome recursos de CPU processando tentativas de login inválidas; o firewall simplesmente descarta os pacotes de quem não conhece a batida secreta.
+> **Segurança:** O `Port Knocking` é excelente porque não consome recursos de CPU processando tentativas de login inválidas; o firewall simplesmente descarta os pacotes de quem não conhece a batida secreta.
