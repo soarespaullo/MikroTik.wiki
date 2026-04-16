@@ -1,7 +1,7 @@
 📂 Guia: Armazenamento SMB e Discos
 ===================================
 
-O MikroTik permite anexar armazenamento externo para expandir a memória flash limitada do dispositivo. Com o SMB (*Server Message Block*), você acessa esses arquivos diretamente pelo explorador de arquivos do Windows ou macOS.
+O MikroTik permite anexar armazenamento externo para expandir a memória flash limitada do dispositivo. Com o SMB (**Server Message Block**), você acessa esses arquivos diretamente pelo explorador de arquivos do Windows ou macOS.
 
 * * * * *
 
