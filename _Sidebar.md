@@ -34,4 +34,4 @@
 * 💬 [Fórum MikroTik](https://forum.mikrotik.com/)
 
 ---
-<sub>Versão da Wiki: 1.0.0</sub>
+<sub>Versão da Wiki: 1.1.0</sub>
