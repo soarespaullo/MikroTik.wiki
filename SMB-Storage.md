@@ -63,7 +63,7 @@ Agora, ative o servidor para que ele fique visível na rede.
 
 1.  Volte para a aba **Settings** em **IP > SMB**.
 
-2.  Marque a caixa **Enabled**.
+2.  No campo **Enabled**, selecione a opção `yes`.
 
 3.  **Domain:** Pode manter `WORKGROUP`.
 
