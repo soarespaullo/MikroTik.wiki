@@ -18,7 +18,7 @@ O **BotFather** é o bot oficial do Telegram que gerencia todos os outros bots.
 
 6. O BotFather enviará uma mensagem de confirmação com o seu HTTP API Token.
 
-- Exemplo de Token: `8733936489:AAGrDezO9N_RVJ98T8p_ZxMs33wwtQm9x_g`
+- Exemplo de Token: `8733935690:AAGrDezO9N_RVJ98T8p_ZxMLÇKJHGYTFR_f`
 
 - **Guarde esse código, ele é a senha do seu bot!**
 
@@ -47,11 +47,11 @@ https://api.telegram.org/bot<SEU_TOKEN>/sendMessage?chat_id=<SEU_CHAT_ID>&text=T
 
 Se você receber uma mensagem no Telegram, as credenciais estão corretas!
 
-4. Aplicando no MikroTik
+## 4. Aplicando no MikroTik
 
 Agora que você tem o **TOKEN** e o **CHAT ID**, basta preencher as variáveis nos seus scripts do RouterOS:
 
 ```
-:local botToken "8733936489:AAGrDezO9N_RVJ98T8p_ZxMs33wwtQm9x_g"
-:local chatId "594807196"
+:local botToken "8733935690:AAGrDezO9N_RVJ98T8p_ZxMLÇKJHGYTFR_f"
+:local chatId "556803685"
 ```
