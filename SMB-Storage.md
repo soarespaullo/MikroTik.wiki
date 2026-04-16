@@ -29,11 +29,11 @@ Para segurança, defina quem pode ler e gravar nos arquivos.
 
 2.  Clique na aba **Users** e depois no **+**.
 
-3.  **Name:** Escolha um nome (ex: `paulo`).
+3.  **Name:** Escolha um nome (ex: `suporte`).
 
 4.  **Password:** Defina uma senha segura.
 
-5.  **Read Only:** Deixe em `no` se quiser enviar arquivos para lá.
+5.  **Read Only:** Deixe `desmarcado` se quiser enviar arquivos para lá.
 
 6.  Clique em **OK**.
 
