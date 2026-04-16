@@ -11,16 +11,20 @@
 * 🔄 [Failover Recursivo](Failover-Recursivo)
 * 🌐 [PPPoE Client/Server](PPPoE-Setup)
 * ⚖️ [Load Balance PCC](Load-Balance)
+* 🚦 [Controle de Banda (Queues)](Controle-Banda)
 
 ### 🔒 Segurança
+* 🔐 [VPN WireGuard](VPN-Access)
 * 🔑 [Device Mode (Fetch/Sched)](Device-Mode)
 * 🛡️ [Firewall Básico](Firewall-Rules)
 * 🚫 [Bloqueio de Serviços](Service-Hardening)
+* 🚪 [Port Knocking (Acesso Seguro)](Port-Knocking)
 
 ### 🛠️ Manutenção
 * 💾 [Scripts de Backup](Backup-RSC)
 * 📝 [Análise de Logs](Log-Analysis)
 * 📈 [Bandwidth Test](Bandwidth-Tools)
+* 📂 [Armazenamento SMB/Discos](SMB-Storage)
 
 ---
 
