@@ -11,7 +11,7 @@
 * 🔄 [Failover Recursivo](Failover-Recursivo)
 * 🌐 [PPPoE Client/Server](PPPoE-Setup)
 * ⚖️ [Load Balance PCC](Load-Balance)
-* 🚦 [Controle de Banda (Queues)](Controle-Banda)
+* 🚦 [Controle de Banda (Queues)](Bandwidth-Management)
 
 ### 🔒 Segurança
 * 🔐 [VPN WireGuard](VPN-Access)
