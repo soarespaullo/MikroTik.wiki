@@ -27,7 +27,7 @@ Para segurança, defina quem pode ler e gravar nos arquivos.
 
 1.  Vá em **IP > SMB**.
 
-2.  Clique na aba **Users** e depois no **+**.
+2.  Clique na aba **Users** e depois no `+`.
 
 3.  **Name:** Escolha um nome (ex: `suporte`).
 
