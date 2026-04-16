@@ -1,5 +1,4 @@
 # 🕒 Guia: Agendamentos Automáticos (Scheduler)
-=============================================
 
 O **Scheduler** (Agendador) é a ferramenta do MikroTik que permite executar scripts ou comandos em horários específicos ou em intervalos regulares (diários, semanais, etc.).
 
