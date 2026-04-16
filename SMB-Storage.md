@@ -1,0 +1,97 @@
+📂 Guia: Armazenamento SMB e Discos
+===================================
+
+O MikroTik permite anexar armazenamento externo para expandir a memória flash limitada do dispositivo. Com o SMB (*Server Message Block*), você acessa esses arquivos diretamente pelo explorador de arquivos do Windows ou macOS.
+
+* * * * *
+
+💾 1. Preparando o Disco (Format)
+---------------------------------
+
+Antes de usar um MicroSD ou Pendrive, ele precisa ser formatado no sistema de arquivos do RouterOS.
+
+1.  No Winbox, vá em **System > Disks**.
+
+2.  Selecione o disco na lista (ex: `disk2` para o MicroSD).
+
+3.  Clique no botão **Format Drive**.
+
+4.  Aguarde até que o campo **Status** mude para `ready`.
+
+* * * * *
+
+🔑 2. Criando Usuários de Acesso
+--------------------------------
+
+Para segurança, defina quem pode ler e gravar nos arquivos.
+
+1.  Vá em **IP > SMB**.
+
+2.  Clique na aba **Users** e depois no **+**.
+
+3.  **Name:** Escolha um nome (ex: `paulo`).
+
+4.  **Password:** Defina uma senha segura.
+
+5.  **Read Only:** Deixe em `no` se quiser enviar arquivos para lá.
+
+6.  Clique em **OK**.
+
+* * * * *
+
+📂 3. Configurando o Compartilhamento (Shares)
+----------------------------------------------
+
+Aqui você define qual pasta do disco será visível na rede.
+
+1.  Ainda em **IP > SMB**, vá na aba **Shares**.
+
+2.  Clique no **+**.
+
+3.  **Name:** Nome da pasta na rede (ex: `BKP-GERAL`).
+
+4.  **Directory:** Clique na seta e selecione o disco (ex: `disk2`).
+
+5.  Clique em **OK**.
+
+* * * * *
+
+🌐 4. Ativando o Serviço SMB
+----------------------------
+
+Agora, ative o servidor para que ele fique visível na rede.
+
+1.  Volte para a aba **Settings** em **IP > SMB**.
+
+2.  Marque a caixa **Enabled**.
+
+3.  **Domain:** Pode manter `WORKGROUP`.
+
+4.  **Interfaces:** Selecione a sua Bridge principal (ex: `REDE SWITCH`).
+
+    -   *Cuidado: Nunca selecione interfaces WAN aqui por segurança.*
+
+5.  Clique em **Apply**.
+
+* * * * *
+
+💻 5. Como Acessar os Arquivos
+------------------------------
+
+### No Windows:
+
+1.  Abra o **Explorador de Arquivos**.
+
+2.  Na barra de endereços, digite o IP do seu MikroTik: `\\10.220.0.1`.
+
+3.  Insira o usuário e senha criados no **Passo 2**.
+
+### No MikroTik (Scripts):
+
+Você pode direcionar seus scripts de backup para salvar direto no disco externo alterando o nome do arquivo no script para: `disk2/meu-backup.rsc`
+
+* * * * *
+
+> [!CAUTION] 
+>
+>**Atenção:** O protocolo SMB consome processamento (CPU). Evite transferir arquivos gigantescos enquanto o roteador estiver sob carga pesada de tráfego, para não afetar a performance da internet.
