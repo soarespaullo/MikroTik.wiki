@@ -19,6 +19,7 @@
 * 🛡️ [Firewall Básico](Firewall-Rules)
 * 🚫 [Bloqueio de Serviços](Service-Hardening)
 * 🚪 [Port Knocking (Acesso Seguro)](Port-Knocking)
+* 🕵️ [Neighbor Discovery (Segurança)](Neighbor-Discovery)
 
 ### 🛠️ Manutenção
 * 💾 [Scripts de Backup](Backup-RSC)
