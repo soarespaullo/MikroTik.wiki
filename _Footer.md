@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TEU_USUARIO/NOME_DO_REPO/wiki">🏠 Início da Wiki</a> • 
-  <a href="https://github.com/TEU_USUARIO/NOME_DO_REPO/issues">⚠️ Reportar Erro</a> • 
-  <a href="https://github.com/TEU_USUARIO/NOME_DO_REPO/blob/main/LICENSE">⚖️ Licença</a>
+  <a href="https://github.com/soarespaullo/MikroTik/wiki">🏠 Início da Wiki</a> • 
+  <a href="https://github.com/soarespaullo/MikroTik/issues">⚠️ Reportar Erro</a> • 
+  <a href="https://github.com/soarespaullo/MikroTik/blob/main/LICENSE">⚖️ Licença</a>
 </p>
 
 ---
