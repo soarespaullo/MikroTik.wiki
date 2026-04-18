@@ -116,8 +116,11 @@ Mantenha seu MikroTik seguro e estável. Vá em **System > Packages** e clique e
 >
 > -   **Long Term:** Versão mais estável, indicada para ambientes de produção que não podem parar.
 >
->
 > -   **Stable:** Versão com novos recursos já testados, mas com atualizações mais frequentes.
+>
+> -   **Testing:** Versão de pré-lançamento. Contém correções recentes e funções novas que ainda podem apresentar comportamentos inesperados.
+>
+> -   **Development:** Versão de desenvolvimento (beta). Usada apenas para testes de laboratório e para desenvolvedores. **Nunca utilize em roteadores de produção**, pois o risco de travamentos é alto.
 
 * * * * *
 
