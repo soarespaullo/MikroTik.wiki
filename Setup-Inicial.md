@@ -126,7 +126,7 @@ Mantenha seu MikroTik seguro e estável. Vá em **System > Packages** e clique e
 
 Nunca use o usuário `admin` sem senha.
 
-1.  Vá em **System > Users** e clique em **+**.
+1.  Vá em **System > Users** e clique em `+`.
 
 2.  **Name:** Crie seu nome de usuário.
 
