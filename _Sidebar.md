@@ -2,6 +2,9 @@
 
 ---
 
+### 🚀 Primeiros Passos
+* 🏁 [Configuração Inicial](Setup-Inicial)
+
 ### ⚡ Automação
 * 🤖 [Bot Telegram](Telegram-Bot-Setup)
 * 🕒 [Agendamentos (Scheduler)](Scheduler-Guides)
