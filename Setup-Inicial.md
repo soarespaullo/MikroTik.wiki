@@ -10,16 +10,14 @@ Este guia aborda os passos fundamentais para tirar um MikroTik da caixa, limpar 
 
 Ao ligar o MikroTik pela primeira vez, um pop-up aparecerá. Clique sempre em **Remove Configuration**.
 
-> [!IMPORTANT] 
+> [!IMPORTANT]
 > Se você esqueceu de clicar ou o roteador já veio configurado, faça o reset manual:
 >
-> 1.  Vá em **System > Reset Configuration**.
->
->
-> 2.  Marque a opção **No Default Configuration**.
->
->
-> 3.  Clique em **Reset Configuration**. Isso garante que o roteador esteja 100% "limpo".
+1.  Vá em **System > Reset Configuration**.
+
+2.  Marque a opção **No Default Configuration**.
+
+3.  Clique em **Reset Configuration**. Isso garante que o roteador esteja 100% "limpo".
 
 * * * * *
 
