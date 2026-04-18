@@ -29,7 +29,7 @@ Esta regra permite que o roteador responda a comunicações que ele mesmo inicio
 🔑 2. Aceitar Lista de Suporte (Rede Confiável)
 -----------------------------------------------
 
-Libera acesso total ao roteador para os IPs que estão na sua lista de permissão.
+Libera acesso total ao roteador para os **IPs** que estão na sua lista de permissão.
 
 1.  **Primeiro, crie a lista:** Vá na aba **Address Lists** e clique em **+**.
 
