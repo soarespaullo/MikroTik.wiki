@@ -105,4 +105,4 @@ No MikroTik, a ordem dos fatores altera o produto! O firewall lê as regras de c
 
 > [!CAUTION]
 >
-> **Cuidado:** Se você colocar a regra de **Drop** acima da regra de **Rede Suporte**, você perderá o acesso ao Winbox imediatamente e precisará de acesso físico ao roteador.
+> Se você colocar a regra de **Drop** acima da regra de **Rede Suporte**, você perderá o acesso ao Winbox imediatamente e precisará de acesso físico ao roteador.
