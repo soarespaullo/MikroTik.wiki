@@ -71,7 +71,7 @@ Utilizaremos duas regras de firewall para criar listas de endereços temporária
 -----------------------------
 
 > [!NOTE]
-> Se você já seguiu o guia de [**Firewall Básico**](https://github.com/soarespaullo/MikroTik/wiki/Firewall-Rules) , você já possui uma regra que aceita a `rede-suporte`. Não é necessário criar uma nova; o Port Knocking apenas adicionará o seu IP temporariamente a essa lista que o Firewall já autoriza.
+> Se você já seguiu o guia de [**Firewall Básico**](https://github.com/soarespaullo/MikroTik/wiki/Firewall-Rules) , você já possui uma regra que aceita a `rede-suporte`. Não é necessário criar uma nova; o `Port Knocking` apenas adicionará o seu IP temporariamente a essa lista que o Firewall já autoriza.
 
 Agora que a lista `rede-suporte` existe, precisamos permitir que ela acesse o roteador.
 
