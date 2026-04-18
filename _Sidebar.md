@@ -29,6 +29,7 @@
 * 📝 [Análise de Logs](Log-Analysis)
 * 📈 [Bandwidth Test](Bandwidth-Tools)
 * 📂 [Armazenamento SMB/Discos](SMB-Storage)
+* 🆙 [Atualização do Sistema](Update-Guide)
 
 ---
 
