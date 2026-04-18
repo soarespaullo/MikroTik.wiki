@@ -1,0 +1,137 @@
+🚀 Guia: Configuração Inicial do MikroTik
+=========================================
+
+Este guia aborda os passos fundamentais para tirar um MikroTik da caixa, limpar as configurações de fábrica e deixá-lo pronto para navegar com segurança e organização.
+
+* * * * *
+
+🧹 1. Limpeza de Fábrica (Reset)
+--------------------------------
+
+Ao ligar o MikroTik pela primeira vez, um pop-up aparecerá. Clique sempre em **Remove Configuration**.
+
+> [!IMPORTANT] 
+> Se você esqueceu de clicar ou o roteador já veio configurado, faça o reset manual:
+>
+> 1.  Vá em **System > Reset Configuration**.
+>
+>
+> 2.  Marque a opção **No Default Configuration**.
+>
+>
+> 3.  Clique em **Reset Configuration**. Isso garante que o roteador esteja 100% "limpo".
+
+* * * * *
+
+🆔 2. Identidade e Organização
+------------------------------
+
+Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
+
+-   **Nome do Roteador:** Vá em **System > Identity** e dê um nome ao seu roteador (ex: `Borda-Principal`).
+
+-   **Renomear Interfaces:** Vá em **Interfaces**. Dê um clique duplo na porta e renomeie para facilitar a identificação:
+
+    -   `ether1` → `ether1-link-vivo`
+
+    -   `ether5` → `ether5-rede-local`
+
+* * * * *
+
+🏠 3. Configuração da Rede Local (LAN)
+--------------------------------------
+
+### **Definir o IP do Roteador:**
+
+1.  Vá em **IP > Addresses** e clique em `+`.
+
+2.  **Address:** `10.220.0.1/24`
+
+3.  **Interface:** `ether5-rede-local` (ou sua Bridge).
+
+### **Criar o Servidor DHCP:**
+
+1.  Vá em **IP > DHCP Server** e clique no botão **DHCP Setup**.
+
+2.  Siga o assistente:
+
+    -   **Interface:** `ether5-rede-local`.
+
+    -   **Gateway:** `10.220.0.1`.
+
+    -   **Addresses to Give Out:** `10.220.0.2-10.220.0.254`.
+
+    -   **DNS Servers:** `8.8.8.8` e `1.1.1.1`.
+
+    -   **Lease Time:** `00:10:00`.
+
+> [!TIP]
+>
+> O **Lease Time** (10 minutos) é o tempo que o IP fica reservado para o dispositivo. Em redes com muita rotatividade, tempos curtos são melhores; em redes fixas, você pode aumentar para `08:00:00` (8 horas).
+
+* * * * *
+
+🌐 4. Ativando o Link de Internet (PPPoE)
+-----------------------------------------
+
+1.  Vá em **PPP > + > PPPoE Client**.
+
+2.  **Aba General:** Nomeie como `pppoe-cliente-vivo` e escolha a interface física (ex: `ether1`).
+
+3.  **Aba Dial Out:** Insira o **User** e **Password** fornecidos pela operadora.
+
+4.  Garanta que **Add Default Route** esteja marcado.
+
+> [!NOTE] 
+>
+> Verifique se o status na parte inferior da janela mostra `connected`.
+
+* * * * *
+
+🛠️ 5. DNS, NAT e Navegação
+---------------------------
+
+Para que os dispositivos da rede interna consigam navegar, precisamos de duas coisas:
+
+1.  **DNS do Sistema:** Vá em **IP > DNS**. Adicione `8.8.8.8` e `1.1.1.1`. Marque **Allow Remote Requests**.
+
+2.  **Regra de NAT:** Vá em **IP > Firewall > NAT** e clique em `+`.
+
+    -   **Chain:** `srcnat`.
+
+    -   **Out. Interface:** `pppoe-cliente-vivo`.
+
+    -   **Action:** `masquerade`.
+
+* * * * *
+
+🆙 6. Atualização do Sistema
+----------------------------
+
+Mantenha seu MikroTik seguro e estável. Vá em **System > Packages** e clique em **Check For Updates**.
+
+> [!NOTE] 
+>
+> **Diferença entre Canais (Channels):**
+>
+> -   **Long Term:** Versão mais estável, indicada para ambientes de produção que não podem parar.
+>
+>
+> -   **Stable:** Versão com novos recursos já testados, mas com atualizações mais frequentes.
+
+* * * * *
+
+👤 7. Criando Usuário de Acesso
+-------------------------------
+
+Nunca use o usuário `admin` sem senha.
+
+1.  Vá em **System > Users** e clique em **+**.
+
+2.  **Name:** Crie seu nome de usuário.
+
+3.  **Group:** `full` (Acesso total).
+
+4.  **Password:** Digite uma senha forte.
+
+5.  Após criar o seu, desative ou remova o usuário `admin` padrão.
