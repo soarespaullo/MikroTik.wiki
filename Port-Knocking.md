@@ -84,7 +84,9 @@ Agora que a lista `rede-suporte` existe, precisamos permitir que ela acesse o ro
 
     -   **Action:** `accept`
 
-4.  **IMPORTANTE:** No Winbox, arraste esta regra para o **topo** da lista (acima do seu "Drop Geral").
+> [!IMPORTANT]
+>
+> No Winbox, arraste esta regra para o **topo** da lista (acima do seu `Drop Geral`).
 
 * * * * *
 
@@ -95,11 +97,13 @@ Quando você estiver fora da sua rede e precisar acessar o Winbox:
 
 1.  **Pelo Navegador:** No celular ou PC, digite na barra de endereços:
 
-    -   `http://teu-dominio.duckdns.org:7788` (Aguarde 2 segundos).
+    -   `http://dominio.duckdns.org:7788` (Aguarde 2 segundos).
 
-    -   `http://teu-dominio.duckdns.org:4455` (Aguarde 2 segundos).
+    -   `http://dominio.duckdns.org:4455` (Aguarde 2 segundos).
 
-    -   *Nota: O navegador dará erro de conexão, isso é normal e significa que a batida funcionou.*
+> [!NOTE]
+>
+> O navegador dará erro de conexão, isso é normal e significa que a batida funcionou.*
 
 2.  **Pelo Winbox:** Abra o Winbox e conecte normalmente usando seu DDNS e a porta **5050**.
 
