@@ -164,7 +164,8 @@ Este método é o mais direto para arquivos pequenos ou técnicos do sistema.
 
 3.  **Para Upar:** Basta arrastar o arquivo do seu computador e soltá-lo **em cima** da pasta do disco na lista.
 
-4.  **Para Mover:** Se o arquivo já estiver na memória interna do MikroTik, você pode clicar com o botão direito nele, selecionar **Copy**, depois clicar na pasta do disco e selecionar **Paste**.
+4.  **Para Mover:** Clique em cima do arquivo e arraste até a pasta criada (ex: `usb1-part1/backups-servidores`).
+
 
 ### B. Via Rede (SMB) - Ideal para Backups de PCs
 
