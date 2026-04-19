@@ -103,7 +103,53 @@ Para que os dispositivos da rede interna consigam navegar, precisamos de duas co
 
 * * * * *
 
-🆙 6. Atualização do Sistema
+🌉 6. Configuração de Bridge (Unir Portas)
+
+A Bridge permite que o `MikroTik` funcione como um `Switch`, unindo várias portas físicas na mesma rede local.
+
+**1\. Criar a Ponte:**
+
+-   Vá em **Bridge** e clique em `+`.
+
+-   **Name:** `REDE-SWITCH`.
+
+-   Clique em **OK**.
+
+**2\. Vincular as Portas:**
+
+-   Na aba **Ports**, clique em `+`.
+
+-   **Interface:** Selecione a porta (ex: `ether2-rede-local`).
+
+-   **Bridge:** `REDE-SWITCH`.
+
+-   Clique em **OK** e repita para as outras portas (exceto a que você está usando para configurar agora, se desejar evitar quedas).
+
+**3\. Migrar o IP Address para a Bridge:** Como o IP estava na `ether5`, precisamos movê-lo para a Bridge para que todas as portas respondam por ele.
+
+-   Vá em **IP > Addresses**.
+
+-   Dê um clique duplo no IP `10.220.0.1/24`.
+
+-   Mude o campo **Interface** de `ether5-rede-local` para **REDE-SWITCH**.
+
+-   Clique em **OK**.
+
+**4\. Migrar o DHCP Server para a Bridge:** Para que os dispositivos recebam IP em qualquer porta da Bridge:
+
+-   Vá em **IP > DHCP Server**.
+
+-   Na aba **DHCP**, dê um clique duplo no servidor criado (ex: `dhcp1`).
+
+-   Mude o campo **Interface** para **REDE-SWITCH**.
+
+-   Clique em **OK**.
+
+> [!IMPORTANT]
+>
+> **Por que mudar?** Se o IP e o DHCP ficarem presos à `ether5`, as outras portas da Bridge (como a `ether2`) não conseguirão navegar ou entregar endereços aos dispositivos. Ao mudar para a interface **REDE-SWITCH**, você ativa a rede em todo o "Switch" virtual.
+
+🆙 7. Atualização do Sistema
 ----------------------------
 
 Mantenha seu MikroTik seguro e estável. Vá em **System > Packages** e clique em **Check For Updates**.
@@ -122,7 +168,7 @@ Mantenha seu MikroTik seguro e estável. Vá em **System > Packages** e clique e
 
 * * * * *
 
-👤 7. Criando Usuário de Acesso
+👤 8. Criando Usuário de Acesso
 -------------------------------
 
 Nunca use o usuário `admin` sem senha.
