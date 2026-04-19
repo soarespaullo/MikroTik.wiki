@@ -177,9 +177,11 @@ Como você já configurou o [**Passo 5**](https://github.com/soarespaullo/MikroT
 
 * * * * *
 
-### ⚠️ Dica de Organização (Subpastas)
-
-Para não virar uma bagunça, você pode criar pastas dentro do disco pelo terminal do Winbox:
+> [!TIP]
+>
+> **Dica de Organização (Subpastas)**
+>
+> Para não virar uma bagunça, você pode criar pastas dentro do disco pelo terminal do Winbox:
 
 1.  Abra o **New Terminal**.
 
