@@ -36,7 +36,7 @@ Ao ativar o Cloud, seu roteador ganha um "nome" na internet. Para sua segurança
 
 1.  **Trocar a senha padrão:** Nunca use o usuário `admin` sem senha (conforme fizemos no Guia de Configuração Inicial).
 
-2.  **Portas de Serviço:** Se você for acessar de fora, lembre-se que as portas padrão (8291 para Winbox) devem estar abertas ou alteradas em **IP > Services**.
+2.  [**Portas de Serviço:**](https://github.com/soarespaullo/MikroTik/wiki/Service-Hardening) Se você for acessar de fora, lembre-se que as portas padrão (8291 para Winbox) devem estar abertas ou alteradas em **IP > Services**.
 
 * * * * *
 
