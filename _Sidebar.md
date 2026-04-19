@@ -35,6 +35,7 @@
 * 📂 [Armazenamento SMB/Discos](SMB-Storage)
 * 🆙 [Atualização do Sistema](Update-Guide)
 * ⏰ [Ajuste de Hora (NTP)](NTP-Client)
+* 🕵️ [RoMON (Acesso Indireto)](RoMON-Setup)
 
 ---
 
