@@ -116,7 +116,7 @@ Agora, ative o servidor para que ele fique visível na rede.
 
 2.  Na barra de endereços, digite o IP do seu MikroTik: `\\10.220.0.1`.
 
-3.  Insira o usuário e senha criados no **Passo 2**.
+3.  Insira o usuário e senha criados no [**Passo 2**](https://github.com/soarespaullo/MikroTik/wiki/SMB-Storage#-2-criando-usu%C3%A1rios-de-acesso).
 
 ### No MikroTik (Scripts):
 
