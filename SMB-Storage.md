@@ -30,7 +30,7 @@ Antes de usar um **MicroSD** ou **Pendrive**, ele precisa ser formatado no siste
 
     -   **MBR Partition Table:** Mantenha marcado para criar a tabela de partição.
 
-4.  Confirme a formatação e aguarde até que o campo **Status** mude para **ready**.
+4.  Clique no botão `Start`e aguarde concluir a formatação.
 
 > [!IMPORTANT]
 >
