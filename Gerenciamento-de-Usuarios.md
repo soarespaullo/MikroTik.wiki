@@ -50,7 +50,7 @@ O usuário `admin` é o alvo número 1 de ataques de força bruta. O ideal é nu
 
 > [!IMPORTANT]
 >
-> **Regra de Ouro:** Nunca exclua ou desative o `admin` antes de testar se o seu novo usuário está funcionando perfeitamente. Caso contrário, você poderá perder o acesso ao roteador!
+> Nunca exclua ou desative o `admin` antes de testar se o seu novo usuário está funcionando perfeitamente. Caso contrário, você poderá perder o acesso ao roteador!
 
 * * * * *
 
