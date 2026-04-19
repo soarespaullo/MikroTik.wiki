@@ -95,11 +95,15 @@ Agora, ative o servidor para que ele fique visível na rede.
 
 3.  **Domain:** Pode manter `WORKGROUP`.
 
-4.  **Interfaces:** Selecione a sua Bridge principal (ex: `REDE SWITCH`).
+4.  **Comment:** Uma breve descrição para sua organização (ex: `MikroTikSMB`).
 
-    -   *Cuidado: Nunca selecione interfaces WAN aqui por segurança.*
+5.  **Interfaces:** Selecione a sua Bridge principal (ex: `REDE SWITCH`).
 
-5.  Clique em **Apply**.
+> [!CAUTION] 
+>
+> Nunca selecione interfaces `WAN` aqui por segurança.
+
+6.  Clique em **Apply**.
 
 * * * * *
 
