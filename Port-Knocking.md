@@ -23,7 +23,7 @@ Imagine que o seu roteador é um cofre com um sistema de segurança inteligente:
 
 ### **Passo 1: A Primeira Batida (Porta 7788)**
 
-1.  Vá em **IP > Firewall > Filter Rules** e clique em **+**.
+1.  Vá em **IP > Firewall > Filter Rules** e clique em `+`.
 
 2.  **Aba General:** `Chain: input`, `Protocol: 6 (tcp)`, `Dst. Port: 7788`.
 
@@ -39,11 +39,13 @@ Imagine que o seu roteador é um cofre com um sistema de segurança inteligente:
 
 1.  Clique em `+` para uma nova regra.
 
-2.  **Aba General:** `Chain: input`, `Protocol: 6 (tcp)`, `Dst. Port: 4455`.
+2.  **Aba General:** `Chain: input`, `Src. Address List: pre-rede-suporte`, `Protocol: 6 (tcp)`, `Dst. Port: 4455`.
 
-3.  **Aba Advanced:** `Src. Address List: pre-rede-suporte`. (Aqui está o segredo: ele só aceita o segundo toque se você deu o primeiro).
+> [!TIP]
+>
+> **Src. Address List:** `pre-rede-suporte` — Aqui está o segredo: o roteador só aceita o segundo toque se você tiver dado o primeiro.
 
-4.  **Aba Action:**
+3.  **Aba Action:**
 
     -   **Action:** `add src to address list`
 
