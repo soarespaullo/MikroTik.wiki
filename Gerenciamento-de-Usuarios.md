@@ -1,5 +1,5 @@
-👤 Guia: Gerenciamento de Usuários e Acessos
-============================================
+👤 Gerenciamento de Usuários
+============================
 
 O controle de usuários permite definir quem pode configurar o roteador e quais alterações cada pessoa pode realizar, além de proteger o equipamento contra acessos não autorizados.
 
@@ -20,27 +20,21 @@ O controle de usuários permite definir quem pode configurar o roteador e quais 
 
 4.  Clique em **OK**.
 
-* * * * *
-
 🛡️ 2. Entendendo os Grupos (Permissões)
 ----------------------------------------
 
-O MikroTik traz três grupos padrão. É fundamental escolher o correto para cada situação:
-
 | **Grupo** | **Nível de Acesso** | **Descrição** |
 | --- | --- | --- |
-| **Full** | **Total** | Pode alterar tudo, inclusive criar/deletar outros usuários e ver senhas. |
+| **Full** | **Total** | Pode alterar tudo, inclusive gerenciar outros usuários e ver senhas. |
 | **Write** | **Configuração** | Pode alterar quase tudo, mas **não** tem acesso ao menu de usuários. |
 | **Read** | **Leitura** | Pode apenas visualizar as configurações e gráficos. Não pode alterar nada. |
 
-* * * * *
-
-🚫 3. Desativando o Usuário Admin (Essencial)
+🚫 3. Desativando/Excluindo o Usuário Admin (Essencial)
 ---------------------------------------------
 
-O usuário `admin` é o alvo número 1 de ataques de força bruta. O ideal é nunca utilizá-lo.
+O usuário `admin` é o alvo número 1 de ataques. O ideal é nunca utilizá-lo.
 
-1.  **Primeiro:** Logue no Winbox com o **novo usuário** que você criou (garanta que ele seja do grupo `full`).
+1.  **Primeiro:** Logue no Winbox com o **novo usuário** que você criou (garanta que ele seja do grupo **Full**).
 
 2.  Vá em **System > Users**.
 
@@ -50,24 +44,33 @@ O usuário `admin` é o alvo número 1 de ataques de força bruta. O ideal é nu
 
 > [!IMPORTANT]
 >
-> Nunca exclua ou desative o `admin` antes de testar se o seu novo usuário está funcionando perfeitamente. Caso contrário, você poderá perder o acesso ao roteador!
-
-* * * * *
+> **Nunca desative o admin antes de testar seu novo usuário!** Se a senha nova estiver errada e você desativar o admin, você perderá o acesso ao roteador.
 
 🔐 4. Restrição por IP (Allowed Address)
 ----------------------------------------
-
-Para segurança máxima, você pode configurar o MikroTik para aceitar o login de um usuário apenas se ele estiver em um computador específico da rede.
 
 1.  Dentro do cadastro do usuário, localize o campo **Allowed Address**.
 
 2.  Digite o IP do seu computador (ex: `10.220.0.50`) ou o range da sua rede local (ex: `10.220.0.0/24`).
 
-3.  Clique em **Apply**.
-
 > [!NOTE]
 >
-> Se você preencher esse campo, mesmo que alguém descubra sua senha, não conseguirá logar se estiver fora dos IPs permitidos.
+> Se preenchido, o sistema bloqueará o login mesmo com a senha correta se o acesso vier de um IP fora da lista.
+
+⏳ 5. Controle de Sessão (Inatividade)
+-------------------------------------
+
+Para evitar que o Winbox fique aberto por esquecimento, configure o tempo de expiração:
+
+1.  **Inactive Timeout:** Defina o tempo de espera (Ex: `00:10:00` para 10 minutos).
+
+2.  **Inactive Policy:** Escolha a ação após o tempo esgotar:
+
+    -   **none (padrão):** Apenas encerra a conexão. Você precisará digitar usuário e senha novamente para entrar.
+
+    -   **logout:** Força o encerramento da sessão atual no roteador. É a opção mais limpa para garantir que o acesso foi fechado.
+
+    -   **lockscreen:** Funciona como o "bloqueio de tela". A sessão continua aberta no fundo, mas o Winbox pede a senha para voltar ao que você estava fazendo.
 
 * * * * *
 
@@ -76,4 +79,6 @@ Para segurança máxima, você pode configurar o MikroTik para aceitar o login d
 
 -   **Logs de Auditoria:** No menu **System > Logs**, você verá exatamente qual usuário fez cada alteração.
 
--   **Segurança Terceirizada:** Se precisar que alguém apenas monitore a rede, dê um acesso `read`. Se for um técnico externo, dê um acesso `write`.
+-   **Segurança:** O **Inactive Timeout** garante que ninguém mexa no seu Winbox se você se ausentar da mesa e esquecer a tela aberta.
+
+-   **Organização:** Permite separar acessos para técnicos (Write) e apenas monitoramento (Read).
