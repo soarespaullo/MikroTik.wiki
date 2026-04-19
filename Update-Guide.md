@@ -56,7 +56,7 @@ Muitos administradores esquecem este passo. Ele atualiza o chip da placa-mãe do
 
 > [!IMPORTANT]
 >
-> Nunca desligue a energia do roteador durante o processo de atualização do firmware (**RouterBOARD**), pois isso pode corromper a BIOS do equipamento.
+> Nunca desligue a energia do roteador durante o processo de atualização do firmware (**RouterBOARD**), pois isso pode corromper a **BIOS** do equipamento.
 
 * * * * *
 
