@@ -95,7 +95,7 @@ Agora, ative o servidor para que ele fique visível na rede.
 
 3.  **Domain:** Pode manter `WORKGROUP`.
 
-4.  **Comment:** Uma breve descrição para sua organização (ex: `MikroTikSMB`).
+4.  **Comment:** Uma breve descrição (ex: `MikroTikSMB`).
 
 5.  **Interfaces:** Selecione a sua Bridge principal (ex: `REDE SWITCH`).
 
