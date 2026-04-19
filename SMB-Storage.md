@@ -110,4 +110,4 @@ Você pode direcionar seus scripts de backup para salvar direto no disco externo
 
 > [!CAUTION] 
 >
->**Atenção:** O protocolo SMB consome processamento (CPU). Evite transferir arquivos gigantescos enquanto o roteador estiver sob carga pesada de tráfego, para não afetar a performance da internet.
+> O protocolo **SMB** consome processamento (`CPU`). Evite transferir arquivos gigantescos enquanto o roteador estiver sob carga pesada de tráfego, para não afetar a performance da internet.
