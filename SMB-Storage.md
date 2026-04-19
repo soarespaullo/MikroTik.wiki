@@ -168,11 +168,11 @@ Este método é o mais direto para arquivos pequenos ou técnicos do sistema.
 
 ### B. Via Rede (SMB) - Ideal para Backups de PCs
 
-Como você já configurou o **Passo 5**, este é o método mais fácil para o dia a dia.
+Como você já configurou o [**Passo 5**](https://github.com/soarespaullo/MikroTik/wiki/SMB-Storage#-5-como-acessar-os-arquivos), este é o método mais fácil para o dia a dia.
 
 1.  Acesse a pasta mapeada no seu Windows ou Linux.
 
-2.  **Copie e cole** os arquivos normalmente, como se fosse um HD externo ou um Pendrive espetado no seu próprio PC.
+2.  **Copie e cole** os arquivos normalmente, como se fosse um **HD externo** ou um **Pendrive** espetado no seu próprio PC.
 
 * * * * *
 
