@@ -64,15 +64,13 @@ Imagine que o seu roteador é um cofre com um sistema de segurança inteligente:
 
 Se você ainda não tem essa regra, crie-a:
 
-1.  **Aba General:** `Chain: input`.
+1.  **Aba General:** `Chain: input`, `Src. Address List: rede-suporte`.
 
-2.  **Aba General:** `Src. Address List: rede-suporte`.
-
-3.  **Aba Action:** `Action: accept`.
+2.  **Aba Action:** `Action: accept`.
 
 > [!IMPORTANT]
 >
-> No Winbox, arraste esta regra para o topo da lista (acima do seu `Drop Geral`).
+> No **Winbox**, arraste esta regra para (acima do seu `Drop Geral`).
 
 * * * * *
 
