@@ -118,9 +118,34 @@ Agora, ative o servidor para que ele fique visível na rede.
 
 3.  Insira o usuário e senha criados no [**Passo 2**](https://github.com/soarespaullo/MikroTik/wiki/SMB-Storage#-2-criando-usu%C3%A1rios-de-acesso).
 
-### No MikroTik (Scripts):
+### No Linux (Interface Gráfica - GNOME/KDE):
 
-Você pode direcionar seus scripts de backup para salvar direto no disco externo alterando o nome do arquivo no script para: `disk2/meu-backup.rsc`
+1.  Abra o gestor de arquivos (Nautilus, Dolphin, Thunar).
+
+2.  Procure pela opção **Outros Locais**, **Rede** ou **Conectar ao Servidor**.
+
+3.  No campo de endereço, utilize o prefixo `smb://`:
+
+    -   `smb://10.220.0.1`
+
+4.  O sistema solicitará o usuário, o domínio (`WORKGROUP`) e a senha.
+
+### No Linux (Terminal):
+
+Se você quiser montar a pasta do `MikroTik` em um diretório do seu sistema (ex: `/mnt/mikrotik`), use o comando:
+
+
+```
+sudo mount -t cifs -o username=SEU_USUARIO //10.220.0.1/NOME_DO_SHARE /mnt/mikrotik
+
+```
+
+Quando não precisar mais do acesso ou for remover o `MicroSD` ou `pendrive` do `MikroTik`, desmonte a pasta no Linux com:
+
+
+```
+sudo umount /mnt/mikrotik
+```
 
 * * * * *
 
