@@ -160,7 +160,7 @@ Este método é o mais direto para arquivos pequenos ou técnicos do sistema.
 
 1.  No Winbox, vá no menu lateral em **Files**.
 
-2.  Na janela *File List*, localize os arquivos que começam com o nome do seu disco (ex: `disk2/` ou `STORAGE/`).
+2.  Na janela *File List*, localize os arquivos que começam com o nome do seu disco (ex: `disk1/` ou `usb1/`).
 
 3.  **Para Upar:** Basta arrastar o arquivo do seu computador e soltá-lo **em cima** da pasta do disco na lista.
 
@@ -170,7 +170,7 @@ Este método é o mais direto para arquivos pequenos ou técnicos do sistema.
 
 Como você já configurou o [**Passo 5**](https://github.com/soarespaullo/MikroTik/wiki/SMB-Storage#-5-como-acessar-os-arquivos), este é o método mais fácil para o dia a dia.
 
-1.  Acesse a pasta mapeada no seu Windows ou Linux.
+1.  Acesse a pasta mapeada no seu `Windows` ou `Linux`.
 
 2.  **Copie e cole** os arquivos normalmente, como se fosse um **HD externo** ou um **Pendrive** espetado no seu próprio PC.
 
