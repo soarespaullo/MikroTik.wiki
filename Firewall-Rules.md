@@ -34,7 +34,7 @@ Esta regra permite que o roteador responda a comunicações que ele mesmo inicio
 
 Libera acesso total ao roteador para os **IPs** que estão na sua lista de permissão.
 
-1.  **Primeiro, crie a lista:** Vá na aba **Address Lists** e clique em **+**.
+1.  **Primeiro, crie a lista:** Vá na aba **Address Lists** e clique em `+`.
 
     -   **List:** `rede-suporte`
 
