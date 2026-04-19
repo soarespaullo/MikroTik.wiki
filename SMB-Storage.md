@@ -162,7 +162,7 @@ Este método é o mais direto para arquivos pequenos ou técnicos do sistema.
 
 2.  Na janela **File**, localize os arquivos que começam com o nome do seu disco (ex: `disk1/` ou `usb1/`).
 
-3.  **Para Upar:** Basta arrastar o arquivo do seu computador e soltá-lo **em cima** da pasta do disco /ou clicar em `upload` no menu lateral.
+3.  **Para Upar:** Basta arrastar o arquivo do seu computador e soltá-lo **em cima** da pasta do disco /ou clicar em `Upload` no menu lateral.
 
 4.  **Para Mover:** Clique em cima do arquivo e arraste até a pasta criada (ex: `usb1-part1/NOME_DA_PASTA`).
 
