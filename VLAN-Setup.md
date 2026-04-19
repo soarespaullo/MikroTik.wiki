@@ -10,7 +10,7 @@ O primeiro passo é dizer ao MikroTik em qual porta física a VLAN vai "viajar".
 
 1.  Vá em **Interfaces > VLAN**.
 
-2.  Clique no botão **"+"**.
+2.  Clique no botão `+`.
 
 3.  Preencha os campos:
 
@@ -52,11 +52,11 @@ Agora que a interface existe, precisamos dar a ela um endereço e um servidor DH
 🛡️ 3. Isolando as Redes (Segurança)
 ------------------------------------
 
-Por padrão, o MikroTik roteia o tráfego entre VLANs. Se você quer que a rede de Visitantes **não** acesse sua rede Principal, use o Firewall:
+Por padrão, o **MikroTik** roteia o tráfego entre **VLANs**. Se você quer que a rede de Visitantes **não** acesse sua rede Principal, use o Firewall:
 
 1.  Vá em **IP > Firewall > Filter Rules**.
 
-2.  Clique no botão **"+"**.
+2.  Clique no botão `+`.
 
 3.  **Chain:** `forward`.
 
@@ -71,7 +71,7 @@ Por padrão, o MikroTik roteia o tráfego entre VLANs. Se você quer que a rede 
 ❓ Quando usar VLANs?
 --------------------
 
--   **Segurança:** Isolar câmeras e dispositivos IoT da sua rede de computadores principal.
+-   **Segurança:** Isolar câmeras e dispositivos `IoT` da sua rede de computadores principal.
 
 -   **Visitantes:** Criar um Wi-Fi separado que só tem acesso à internet, sem ver seus arquivos.
 
