@@ -34,7 +34,7 @@ Antes de usar um **MicroSD** ou **Pendrive**, ele precisa ser formatado no siste
 
 > [!IMPORTANT]
 >
-> A formatação apagará todos os dados contidos no cartão ou pendrive. Certifique-se de selecionar o disco correto antes de clicar em Format.
+> A formatação apagará todos os dados contidos no `cartão` ou `pendrive`. Certifique-se de selecionar o disco correto antes de clicar em Format.
 
 * * * * *
 
