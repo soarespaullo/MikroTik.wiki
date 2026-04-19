@@ -31,7 +31,7 @@ Agora que a interface existe, precisamos dar a ela um endereço e um servidor DH
 
 1.  Vá em **IP > Addresses**.
 
-2.  Clique no botão **"+"**.
+2.  Clique no botão `+`.
 
 3.  **Address:** Digite o IP da rede (ex: `192.168.10.1/24`).
 
