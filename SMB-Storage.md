@@ -20,6 +20,14 @@ Antes de usar um **MicroSD** ou **Pendrive**, ele precisa ser formatado no siste
 
 3.  Selecione o disco desejado e clique no botão **Format Drive**.
 
+4. Configure as opções conforme abaixo:
+
+    -   **File System:** Use `ext4` (mais estável e moderno).
+
+    -   **Label:** Nome do disco (ex: `STORAGE`).
+
+    -   **MBR Partition Table:** Mantenha marcado para criar a tabela de partição.
+
 4.  Confirme a formatação e aguarde até que o campo **Status** mude para **ready**.
 
 > [!IMPORTANT]
