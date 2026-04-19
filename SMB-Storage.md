@@ -5,18 +5,26 @@ O MikroTik permite anexar armazenamento externo para expandir a memória flash l
 
 * * * * *
 
-💾 1. Preparando o Disco (Format)
----------------------------------
+💾 1. Preparando o Armazenamento (Format)
+-----------------------------------------
 
-Antes de usar um **MicroSD** ou **Pendrive**, ele precisa ser formatado no sistema de arquivos do `RouterOS`.
+Antes de usar um **MicroSD** ou **Pendrive**, ele precisa ser formatado no sistema de arquivos do **RouterOS** para que o sistema consiga gravar os arquivos corretamente.
 
 1.  No Winbox, vá em **System > Disks**.
 
-2.  Selecione o disco na lista (ex: `disk2` para o MicroSD).
+2.  Localize o seu dispositivo na lista:
 
-3.  Clique no botão **Format Drive**.
+    -   **MicroSD:** Geralmente aparece como `disk1` ou `disk2`.
 
-4.  Aguarde até que o campo **Status** mude para `ready`.
+    -   **Pendrive USB:** Geralmente aparece como `usb1`.
+
+3.  Selecione o disco desejado e clique no botão **Format Drive**.
+
+4.  Confirme a formatação e aguarde até que o campo **Status** mude para **ready**.
+
+> [!IMPORTANT]
+>
+> A formatação apagará todos os dados contidos no cartão ou pendrive. Certifique-se de selecionar o disco correto antes de clicar em Format.
 
 * * * * *
 
