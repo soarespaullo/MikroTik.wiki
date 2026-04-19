@@ -149,6 +149,43 @@ sudo umount /mnt/mikrotik
 
 * * * * *
 
+📤 6. Como Upar Arquivos para o Disco
+-------------------------------------
+
+Existem duas formas principais de colocar arquivos no seu `MicroSD` ou `Pendrive`:
+
+### A. Via Winbox (Ideal para Firmware e Scripts)
+
+Este método é o mais direto para arquivos pequenos ou técnicos do sistema.
+
+1.  No Winbox, vá no menu lateral em **Files**.
+
+2.  Na janela *File List*, localize os arquivos que começam com o nome do seu disco (ex: `disk2/` ou `STORAGE/`).
+
+3.  **Para Upar:** Basta arrastar o arquivo do seu computador e soltá-lo **em cima** da pasta do disco na lista.
+
+4.  **Para Mover:** Se o arquivo já estiver na memória interna do MikroTik, você pode clicar com o botão direito nele, selecionar **Copy**, depois clicar na pasta do disco e selecionar **Paste**.
+
+### B. Via Rede (SMB) - Ideal para Backups de PCs
+
+Como você já configurou o **Passo 5**, este é o método mais fácil para o dia a dia.
+
+1.  Acesse a pasta mapeada no seu Windows ou Linux.
+
+2.  **Copie e cole** os arquivos normalmente, como se fosse um HD externo ou um Pendrive espetado no seu próprio PC.
+
+* * * * *
+
+### ⚠️ Dica de Organização (Subpastas)
+
+Para não virar uma bagunça, você pode criar pastas dentro do disco pelo terminal do Winbox:
+
+1.  Abra o **New Terminal**.
+
+2.  Digite o comando: `/file add name=usb1-part1/NOME_DA_PASTA type=directory` *(Substitua `usb1-part1` pelo nome do seu slot e escolha o nome da pasta).*
+
+
+
 > [!CAUTION] 
 >
 > O protocolo **SMB** consome processamento (`CPU`). Evite transferir arquivos gigantescos enquanto o roteador estiver sob carga pesada de tráfego, para não afetar a performance da internet.
