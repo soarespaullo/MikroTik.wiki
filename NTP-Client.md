@@ -27,7 +27,7 @@ Agora vamos configurar o roteador para buscar a hora exata nos servidores oficia
 
 2.  Marque a caixa **Enabled**.
 
-3.  No campo **NTP Servers**, adicione os seguintes servidores:
+3.  No campo **NTP Servers**, clique no `+` adicione os seguintes servidores:
 
     -   `a.st1.ntp.br`
 
