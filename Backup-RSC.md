@@ -10,7 +10,7 @@ Antes de automatizar, o MikroTik precisa ter permissão para enviar e-mails.
 
 2. Preencha os campos conforme seu provedor (Exemplo Gmail):
 
-- **Server**: `74.125.20.108` (IP do https://www.google.com/search?q=smtp.gmail.com) ou o nome do servidor.
+- **Server**: `smtp.gmail.com`
 
 - **Port**: `587`
 
