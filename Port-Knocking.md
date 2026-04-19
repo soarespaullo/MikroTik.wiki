@@ -37,7 +37,7 @@ Imagine que o seu roteador é um cofre com um sistema de segurança inteligente:
 
 ### **Passo 2: A Segunda Batida (Porta 4455)**
 
-1.  Clique em **+** para uma nova regra.
+1.  Clique em `+` para uma nova regra.
 
 2.  **Aba General:** `Chain: input`, `Protocol: 6 (tcp)`, `Dst. Port: 4455`.
 
