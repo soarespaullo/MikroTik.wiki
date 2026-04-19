@@ -25,6 +25,7 @@
 * 🚪 [Port Knocking (Acesso Seguro)](Port-Knocking)
 * 🕵️ [Neighbor Discovery (Segurança)](Neighbor-Discovery)
 * ☁️ [IP Cloud (DDNS)](Cloud-DDNS)
+* 👤 [Gerenciamento de Usuários](Gerenciamento-de-Usuarios)
 
 ### 🛠️ Manutenção
 * 💾 [Scripts de Backup](Backup-RSC)
