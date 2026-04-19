@@ -58,7 +58,7 @@ O `MikroTik` possui um assistente que cria todas as regras de `firewall` e `NAT`
 
 > [!TIP]
 >
-> **O segredo do Rate Limit:** O primeiro valor é o `Upload` e o segundo é o `Download`. Use sempre o sufixo "M" para Megas.
+> **O segredo do Rate Limit:** O primeiro valor é o `Upload` e o segundo é o `Download`. Use sempre o sufixo `M` para Megas.
 
 * * * * *
 
@@ -67,7 +67,7 @@ O `MikroTik` possui um assistente que cria todas as regras de `firewall` e `NAT`
 
 Para liberar o acesso de alguém manualmente:
 
-1.  Vá na aba **Users** e clique no **+**.
+1.  Vá na aba **Users** e clique no `+`.
 
 2.  **Server:** Selecione `all` ou o seu servidor de hotspot.
 
