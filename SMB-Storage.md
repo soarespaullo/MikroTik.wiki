@@ -70,6 +70,16 @@ Aqui você define qual pasta do disco será visível na rede.
 
 4.  **Directory:** Clique na seta e selecione o disco (ex: `disk2`).
 
+5. **Ajuste as permissões de acesso:**
+
+    -   **Read Only:** Se marcado, os usuários poderão apenas ver e baixar arquivos, mas não poderão apagar ou salvar nada no disco.
+
+    -   **Required Encryption:** Obriga que a conexão entre o PC e o MikroTik seja criptografada (mais seguro, recomendado para versões modernas do Windows).
+
+    -   **Valid User:** Digite aqui os usuários (criados na aba Users do SMB) que podem acessar esta pasta. Se deixar vazio, todos os usuários válidos acessam.
+
+    -   **Invalid User:** Digite os usuários que estão proibidos de acessar esta pasta específica.
+
 5.  Clique em **OK**.
 
 * * * * *
