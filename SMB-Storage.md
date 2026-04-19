@@ -22,6 +22,8 @@ Antes de usar um **MicroSD** ou **Pendrive**, ele precisa ser formatado no siste
 
 4. Configure as opções conforme abaixo:
 
+    -   **Slot:** Indica o local físico (**MicroSD** ou **USB**).
+
     -   **File System:** Use `ext4` (mais estável e moderno).
 
     -   **Label:** Nome do disco (ex: `STORAGE`).
