@@ -48,7 +48,7 @@ O `MikroTik` possui um assistente que cria todas as regras de `firewall` e `NAT`
 
 É aqui que você define a velocidade da internet para os clientes.
 
-1.  Vá na aba **User Profiles** e clique no **+**.
+1.  Vá na aba **User Profiles** e clique no `+`.
 
 2.  **Name:** `perfil-10mb`
 
@@ -56,7 +56,9 @@ O `MikroTik` possui um assistente que cria todas as regras de `firewall` e `NAT`
 
 4.  **Rate Limit (rx/tx):** Defina a velocidade (ex: `10M/10M`).
 
-> [!TIP] **O segredo do Rate Limit:** O primeiro valor é o Upload e o segundo é o Download. Use sempre o sufixo "M" para Megas.
+> [!TIP]
+>
+> **O segredo do Rate Limit:** O primeiro valor é o `Upload` e o segundo é o `Download`. Use sempre o sufixo "M" para Megas.
 
 * * * * *
 
