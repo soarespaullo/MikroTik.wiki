@@ -46,7 +46,7 @@ O usuário `admin` é o alvo número 1 de ataques de força bruta. O ideal é nu
 
 3.  Clique uma vez sobre o usuário `admin`.
 
-4.  Clique no botão **"X" (Disable)** no topo da janela.
+4.  Clique no botão **"X" (Remove)** no topo da janela.
 
 > [!IMPORTANT]
 >
