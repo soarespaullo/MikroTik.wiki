@@ -104,6 +104,7 @@ Para que os dispositivos da rede interna consigam navegar, precisamos de duas co
 * * * * *
 
 🌉 6. Configuração de Bridge (Unir Portas)
+----------------------------------------
 
 A Bridge permite que o `MikroTik` funcione como um `Switch`, unindo várias portas físicas na mesma rede local.
 
@@ -148,6 +149,8 @@ A Bridge permite que o `MikroTik` funcione como um `Switch`, unindo várias port
 > [!IMPORTANT]
 >
 > **Por que mudar?** Se o IP e o DHCP ficarem presos à `ether5`, as outras portas da Bridge (como a `ether2`) não conseguirão navegar ou entregar endereços aos dispositivos. Ao mudar para a interface **REDE-SWITCH**, você ativa a rede em todo o "Switch" virtual.
+
+* * * * *
 
 🆙 7. Atualização do Sistema
 ----------------------------
