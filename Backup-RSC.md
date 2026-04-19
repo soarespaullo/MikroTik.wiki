@@ -110,4 +110,5 @@ Para que o script acima rode sozinho (ex: toda madrugada):
 6. **On Event**: `Digite o nome do script: backup_email`.
 
 >[!CAUTION]
-**Atenção**: Sempre verifique na aba **Log** se o envio foi bem-sucedido. Se aparecer "Error sending e-mail", verifique suas credenciais em **Tools > Email**.
+>
+> Sempre verifique na aba **Log** se o envio foi bem-sucedido. Se aparecer "Error sending e-mail", verifique suas credenciais em **Tools > Email**.
