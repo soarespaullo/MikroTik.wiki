@@ -25,6 +25,7 @@
 * 🚫 [Bloqueio de Serviços](Service-Hardening)
 * 🚪 [Port Knocking (Acesso Seguro)](Port-Knocking)
 * 🕵️ [Neighbor Discovery (Segurança)](Neighbor-Discovery)
+* 🚪 [Port Forwarding (Redirecionamento)](Port-Forwarding)
 * ☁️ [IP Cloud (DDNS)](Cloud-DDNS)
 * 👤 [Gerenciamento de Usuários](Gerenciamento-de-Usuarios)
 
