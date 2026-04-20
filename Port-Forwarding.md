@@ -22,7 +22,7 @@ Neste exemplo, vamos redirecionar o tráfego HTTPS (porta **443**) para o servid
 >
 > **Ajuste para Acesso Interno (Aba Extra):** 
 >
-> Se você pretende acessar este servidor usando o **DDNS/IP Público** mesmo estando dentro da rede local, vá na aba **Extra** e defina **Dst. Address Type: local**. Isso é essencial para que o [**Hairpin NAT**]() funcione corretamente sem precisar travar a regra em uma interface (`WAN`).
+> Se você pretende acessar este servidor usando o **DDNS/IP Público** mesmo estando dentro da rede local, vá na aba **Extra** e defina **Dst. Address Type: local**. Isso é essencial para que o [**Hairpin NAT**](https://github.com/soarespaullo/MikroTik/wiki/Hairpin-NAT) funcione corretamente sem precisar travar a regra em uma interface (`WAN`).
 
 4.  Mude para a aba **Action** e configure o destino:
 
