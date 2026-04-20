@@ -12,7 +12,7 @@ Antes de buscar a hora na internet, precisamos dizer ao roteador em qual parte d
 
 2.  Na aba **Time**, verifique se o campo **Time Zone Name** está correto.
 
-    -   Para a maior parte do Brasil, use: `America/Fortaleza`.
+    -   Para a maior parte do Brasil, use: `America/Sao_Paulo`.
 
 3.  Marque a opção **Time Zone Autodetect**
 
