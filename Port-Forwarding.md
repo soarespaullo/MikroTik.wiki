@@ -18,8 +18,6 @@ Neste exemplo, vamos redirecionar o tráfego HTTPS (porta **443**) para o servid
 
     -   **Dst. Port:** `443`
 
-    -   **In. Interface:** Selecione a sua interface de internet (ex: `pppoe-out1` ou `ether1-wan`).
-
 > [!NOTE]
 >
 > Definir a interface de entrada é crucial para a segurança.
