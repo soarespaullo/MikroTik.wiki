@@ -1,0 +1,59 @@
+### 📖 Guia: Port Forwarding (Redirecionamento de Portas)
+
+O redirecionamento de portas permite que um serviço hospedado na sua rede interna (como um `servidor web`, `câmera` ou `sistema`) seja acessado externamente através do `IP` da sua `WAN`.
+
+#### 🛠️ Configuração Passo a Passo
+
+Neste exemplo, vamos redirecionar o tráfego HTTPS (porta **443**) para o servidor interno com o IP **10.220.0.100**.
+
+1.  No Winbox, acesse o menu **IP > Firewall**.
+
+2.  Vá até a aba **NAT** e clique no botão `+`.
+
+3.  Na aba **General**, preencha os campos abaixo:
+
+    -   **Chain:** `dstnat`
+
+    -   **Protocol:** `6 (tcp)`
+
+    -   **Dst. Port:** `443`
+
+    -   **In. Interface:** Selecione a sua interface de internet (ex: `pppoe-out1` ou `ether1-wan`).
+
+> [!NOTE]
+>
+> Definir a interface de entrada é crucial para a segurança.
+
+4.  Mude para a aba **Action** e configure o destino:
+
+    -   **Action:** `dst-nat`
+
+    -   **To Addresses:** `10.220.0.100`
+
+5.  **Comentário (Comment):**
+
+    -   Adicione uma identificação para sua organização: `Acesso Externo - Servidor Web`.
+
+6.  Clique em **Apply** e **OK**.
+
+* * * * *
+
+### 🛡️ Boas Práticas de Segurança
+
+Ao abrir a porta 443 (HTTPS), seu dispositivo ficará exposto à internet. Considere estas proteções:
+
+-   **Restrição por IP de Origem:** Se apenas uma empresa ou pessoa específica precisa acessar, vá na aba **General** e em **Src. Address** coloque o IP fixo de quem vai acessar.
+
+-   **Porta Externa Diferente:** Você pode usar uma porta externa "disfarçada" (ex: `8443`) que redireciona para a `443` interna. Para isso, mude o **Dst. Port** para `8443` e mantenha o **To Ports** como `443`.
+
+* * * * *
+
+### 🔍 Como testar?
+
+1.  Certifique-se de que o serviço no IP `10.220.0.100` está ativo e aceitando conexões na porta `443`.
+
+2.  Tente acessar pelo seu IP Público (encontrado em `IP > Cloud`) usando um dispositivo **fora** da sua rede (como o 4G do celular).
+
+> [!CAUTION]
+>
+> Se você tentar acessar pelo IP externo estando conectado na rede local (`Wi-Fi/Cabo da mesma rede`), o acesso pode falhar devido à falta de uma regra de **Hairpin NAT**. Teste sempre por uma conexão externa.
