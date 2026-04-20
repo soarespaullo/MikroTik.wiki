@@ -51,6 +51,14 @@ Ao abrir a porta `443 (HTTPS)`, seu dispositivo ficará exposto à internet. Con
 
 -   **Porta Externa Diferente:** Você pode usar uma porta externa "disfarçada" (ex: `8443`) que redireciona para a `443` interna. Para isso, mude o **Dst. Port** para `8443` e mantenha o **To Ports** como `443`.
 
+> [!TIP]
+>
+> **Acesso via Porta Personalizada:** Ao usar uma porta externa "disfarçada" (ex: **8443**), você deve obrigatoriamente especificá-la ao digitar o endereço no navegador ou aplicativo.
+
+-   **Exemplo:** `https://seudominio.ddns.net:8443`
+
+O MikroTik receberá a conexão na **8443** e fará a entrega silenciosa para a porta **443** interna do seu servidor. Se você não digitar `:8443`, o navegador tentará a porta padrão (443) e a conexão falhará.
+
 * * * * *
 
 ### 🔍 Como testar?
