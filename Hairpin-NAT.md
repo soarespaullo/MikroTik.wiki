@@ -2,7 +2,7 @@
 
 #### O Problema
 
-Quando você tenta acessar o seu **IP Externo** (ou DDNS) estando dentro da rede local, o pacote chega ao roteador, mas "**se perde**" na hora de voltar para o seu computador, fazendo a conexão falhar. O `Hairpin NAT` corrige esse redirecionamento interno.
+Quando você tenta acessar o seu **IP Externo** (ou **DDNS**) estando dentro da rede local, o pacote chega ao roteador, mas "**se perde**" na hora de voltar para o seu computador, fazendo a conexão falhar. O `Hairpin NAT` corrige esse redirecionamento interno.
 
 #### 🛠️ Configuração Passo a Passo
 
@@ -30,7 +30,7 @@ Se quiser aplicar a regra apenas a um serviço (ex: HTTPS):
 
 #### 🎯 Opção B: Para múltiplas portas (Recomendado)
 
-Se você tem várias portas (80, 443, 2222) para o mesmo servidor:
+Se você tem várias portas (`80, 443, 2222`) para o mesmo servidor:
 
 -   **Dst. Port:** (Deixe em branco)
 
@@ -38,7 +38,7 @@ Se você tem várias portas (80, 443, 2222) para o mesmo servidor:
 
 > [!NOTE]
 >
-> Ao deixar em branco, a regra funcionará automaticamente para qualquer porta redirecionada para esse IP.*
+> Ao deixar em branco, a regra funcionará automaticamente para qualquer porta redirecionada para esse IP.
 
 1.  Na aba **Action**:
 
