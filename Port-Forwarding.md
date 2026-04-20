@@ -40,7 +40,7 @@ Neste exemplo, vamos redirecionar o tráfego HTTPS (porta **443**) para o servid
 
 ### 🛡️ Boas Práticas de Segurança
 
-Ao abrir a porta 443 (HTTPS), seu dispositivo ficará exposto à internet. Considere estas proteções:
+Ao abrir a porta `443 (HTTPS)`, seu dispositivo ficará exposto à internet. Considere estas proteções:
 
 -   **Restrição por IP de Origem:** Se apenas uma empresa ou pessoa específica precisa acessar, vá na aba **General** e em **Src. Address** coloque o IP fixo de quem vai acessar.
 
@@ -56,4 +56,4 @@ Ao abrir a porta 443 (HTTPS), seu dispositivo ficará exposto à internet. Consi
 
 > [!CAUTION]
 >
-> Se você tentar acessar pelo IP externo estando conectado na rede local (`Wi-Fi/Cabo da mesma rede`), o acesso pode falhar devido à falta de uma regra de **Hairpin NAT**. Teste sempre por uma conexão externa.
+> Se você tentar acessar pelo IP externo estando conectado na rede local (`Wi-Fi/Cabo da mesma rede`), o acesso pode falhar devido à falta de uma regra de [**Hairpin NAT**](https://github.com/soarespaullo/MikroTik/wiki/Hairpin-NAT). Teste sempre por uma conexão externa.
