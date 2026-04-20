@@ -18,9 +18,11 @@ Neste exemplo, vamos redirecionar o tráfego HTTPS (porta **443**) para o servid
 
     -   **Dst. Port:** `443`
 
-> [!NOTE]
+> [!IMPORTANT]
 >
-> Definir a interface de entrada é crucial para a segurança.
+> **Ajuste para Acesso Interno (Aba Extra):** 
+>
+> Se você pretende acessar este servidor usando o **DDNS/IP Público** mesmo estando dentro da rede local, vá na aba **Extra** e defina **Dst. Address Type: local**. Isso é essencial para que o [**Hairpin NAT**]() funcione corretamente sem precisar travar a regra em uma interface (`WAN`).
 
 4.  Mude para a aba **Action** e configure o destino:
 
