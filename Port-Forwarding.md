@@ -44,6 +44,11 @@ Ao abrir a porta `443 (HTTPS)`, seu dispositivo ficará exposto à internet. Con
 
 -   **Restrição por IP de Origem:** Se apenas uma empresa ou pessoa específica precisa acessar, vá na aba **General** e em **Src. Address** coloque o IP fixo de quem vai acessar.
 
+
+> [!NOTE]
+>
+> **Sobre o Src. Address:** O IP a ser inserido neste campo deve ser o **IP Público (Internet)** da pessoa/empresa que realizará o acesso. IPs privados/locais (ex: 192.168.x.x) não funcionam aqui, pois não trafegam pela internet. Caso o visitante não possua um IP fixo, deixe o campo em branco.
+
 -   **Porta Externa Diferente:** Você pode usar uma porta externa "disfarçada" (ex: `8443`) que redireciona para a `443` interna. Para isso, mude o **Dst. Port** para `8443` e mantenha o **To Ports** como `443`.
 
 * * * * *
