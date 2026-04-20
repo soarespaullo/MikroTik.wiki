@@ -52,7 +52,7 @@ Ao abrir a porta 443 (HTTPS), seu dispositivo ficará exposto à internet. Consi
 
 1.  Certifique-se de que o serviço no IP `10.220.0.100` está ativo e aceitando conexões na porta `443`.
 
-2.  Tente acessar pelo seu IP Público (encontrado em `IP > Cloud`) usando um dispositivo **fora** da sua rede (como o 4G do celular).
+2.  Tente acessar pelo seu IP Público (encontrado em [IP Cloud](https://github.com/soarespaullo/MikroTik/wiki/Cloud-DDNS)) usando um dispositivo **fora** da sua rede (como o 4G/5G do celular).
 
 > [!CAUTION]
 >
