@@ -26,6 +26,7 @@
 * 🚪 [Port Knocking (Acesso Seguro)](Port-Knocking)
 * 🕵️ [Neighbor Discovery (Segurança)](Neighbor-Discovery)
 * 🚪 [Port Forwarding (Redirecionamento)](Port-Forwarding)
+* 🔄 [Hairpin NAT (Acesso Interno)](Hairpin-NAT)
 * ☁️ [IP Cloud (DDNS)](Cloud-DDNS)
 * 👤 [Gerenciamento de Usuários](Gerenciamento-de-Usuarios)
 
