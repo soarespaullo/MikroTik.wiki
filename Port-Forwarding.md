@@ -69,7 +69,7 @@ O MikroTik receberá a conexão na **8443** e fará a entrega silenciosa para a 
 >
 > **Teste de Porta Aberta:** 
 >
-> Acesse o site [YouGetSignal (Port Forwarding Tester)](https://www.yougetsignal.com/tools/open-ports/) e:
+> Acesse o site [YouGetSignal (Port Forwarding Tester)](https://www.yougetsignal.com/tools/open-ports/){:target="_blank"} e:
 
 -   Verifique se o **Remote Address** é o seu IP público atual.
 
