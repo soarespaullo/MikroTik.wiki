@@ -66,6 +66,10 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 > [!TIP]
 >
 > O **Lease Time** (30 minutos) é o tempo que o IP fica reservado para o dispositivo. Em redes com muita rotatividade, tempos curtos são melhores; em redes fixas, você pode aumentar para `08:00:00` (8 horas).
+>
+> **Addresses to Give Out.** Caso você precise reservar `IPs` para equipamentos fixos (como `Servidores`, `Impressoras` ou `DVRs`), ajuste o range para iniciar em um número mais alto, por exemplo: `10.220.0.100-10.220.0.254`.
+>
+> Isso deixa os `IPs` iniciais (`.2 ao .99`) livres para você configurar manualmente nos aparelhos, garantindo que o `MikroTik` não entregue esses mesmos > endereços para outros dispositivos via `DHCP`, evitando conflitos de `IP` na rede.
 
 * * * * *
 
