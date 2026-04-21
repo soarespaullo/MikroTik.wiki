@@ -16,7 +16,7 @@ O Failover baseia-se na **Distância**. O link com a menor distância é o prefe
 
 1.  Acesse o menu **IP > Routes**.
 
-2.  Clique no botão **[ + ]** para o link principal:
+2.  Clique no botão `+` para o link principal:
 
     -   **Gateway:** `pppoe-cliente-proxxima`
 
