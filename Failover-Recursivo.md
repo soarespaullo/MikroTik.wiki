@@ -1,7 +1,7 @@
 🌐 Guia: Failover Automático (Redundância de Links)
 ===================================================
 
-Este guia descreve como configurar a redundância de links na RB750Gr3, priorizando o link **Proxxima (PPPoE)** e assumindo o link **Unitell (DHCP)** automaticamente em caso de falha.
+Este guia descreve como configurar a redundância de links na **RB750Gr3**, priorizando o link **Proxxima (PPPoE)** e assumindo o link **Unitell (DHCP)** automaticamente em caso de falha.
 
 🛠️ 1. Estrutura de Rotas (Distância Administrativa)
 ----------------------------------------------------
