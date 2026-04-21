@@ -1,5 +1,5 @@
 🌐 Guia: Failover com Netwatch (Redundância de Links)
-===================================================
+=====================================================
 
 Este guia descreve como configurar a redundância de links na **RB750Gr3**, priorizando o link **Proxxima (PPPoE)** e assumindo o link **Unitell (DHCP)** automaticamente em caso de falha.
 
@@ -12,71 +12,105 @@ O Failover baseia-se na **Distância**. O link com a menor distância é o prefe
 
 -   **Link de Backup (Unitell):** Definido com `Distance: 2`.
 
-### Configuração no Winbox:
+* * * * *
 
-1.  Acesse o menu **IP > Routes**.
+🛤️ 2. Desativando a Rota Padrão Dinâmica
+-----------------------------------------
 
-2.  Clique no botão `+` para o link principal:
+Para que o Failover funcione, o MikroTik não pode gerenciar as rotas sozinho. Precisamos transformar as rotas dinâmicas em rotas manuais para que o Netwatch tenha controle sobre elas.
 
-    -   **Gateway:** `pppoe-cliente-proxxima`
+### Passo 1: Tornar a Rota Manual (Copy)
 
-    -   **Distance:** `1`
+1.  Acesse **IP > Routes**.
 
-    -   **Check Gateway:** `ping` (Isso faz o MikroTik testar o gateway constantemente).
+2.  Localize a rota default do **Link 1** (aquela com `Dst. Address: 0.0.0.0/0` e que tem um **D** de dinâmica ao lado).
 
-    -   **Comment:** `LINK PROXXIMA`
+3.  Clique duas vezes nela e clique no botão **Copy**.
 
-3.  Clique no botão `+` para o link de backup:
+4.  Na nova janela que abriu, clique em **Apply** e depois em **OK**.
 
-    -   **Gateway:** `192.168.1.1` (IP do modem Unitell).
+    -   *Isso criará uma cópia estática (manual) da rota atual.*
 
-    -   **Distance:** `2`
+5.  **Repita o mesmo procedimento** para o **Link 2** (`Unitell`).
 
-    -   **Comment:** `LINK UNITELL BKP`
+### Passo 2: Desativar a Rota Automática na Interface
+
+Agora precisamos dizer ao MikroTik para não criar mais as rotas dinâmicas:
+
+1.  Vá em **PPP > Interfaces** (para o link Proxxima) ou **IP > DHCP Client** (para o link Unitell).
+
+2.  Dê dois cliques na interface (ex: `pppoe-cliente-proxxima`).
+
+3.  Altere o campo **Add Default Route** para **no**.
+
+4.  Clique em **Apply** e **OK**.
+
+5.  **Repita o mesmo procedimento** para o segundo link (`ether2-link-unitell-dhcp`).
+
+> [!IMPORTANT] 
+>
+> **Não esquecer de comentar as rotas!**
+>
+> Após criar as cópias manuais no Passo 1, clique com o botão direito sobre elas e use a opção **Comment**. Nomeie-as exatamente como: `LINK PROXXIMA` e `LINK UNITELL BKP`.
 
 * * * * *
 
-🛰️ 2. Monitoramento Ativo com Netwatch
+🛰️ 3. Criando a Rota para Monitoramento (Check Host)
+-----------------------------------------------------
+
+Esta rota força o MikroTik a testar o IP de destino exclusivamente através do link principal, evitando falsos positivos.
+
+1.  Acesse o menu **IP > Routes** e clique no botão `+`.
+
+2.  Na aba **General**, preencha:
+
+    -   **Dst. Address:** `202.12.27.33`
+
+    -   **Gateway:** `pppoe-cliente-proxxima`
+
+    -   **Check Gateway:** `ping`
+
+3.  Clique em **Comment** e digite: `ROTA PARA MONITORAMENTO PROXXIMA`.
+
+4.  Clique em **Apply** e **OK**.
+
+* * * * *
+
+👁️ 4. Monitoramento Ativo com Netwatch
 ---------------------------------------
 
-Para garantir que o Failover ocorra mesmo quando o PPPoE está "conectado" mas sem internet, usamos o **Netwatch**. Ele monitora um IP externo e desativa a rota principal se o ping falhar.
+O Netwatch monitora o IP externo e desativa a rota principal se o ping falhar.
 
-### Configuração no Winbox:
+1.  Acesse **Tools > Netwatch** e clique no botão `+`.
 
-1.  Acesse **Tools > Netwatch**.
+2.  Na aba **Host**:
 
-2.  Clique no botão `+` e configure na aba **Host**:
+    -   **Host:** `202.12.27.33`
 
-    -   **Host Monitorado:** `202.12.27.33` [(**DNS Root Server**)](https://www.iana.org/domains/root/servers).
-    
     -   **Type:** `icmp`
 
-    -   **Interval:** `00:00:15` (Testar a cada 15 segundos).
+    -   **Interval:** `00:00:15`
 
     -   **Packet Count:** `20`
 
-    -   **Thr. Loss Count:** `5` 
+    -   **Thr. Loss Count:** `5`
 
-3.  Na aba **Down** (O que fazer quando a internet cair):
+3.  Na aba **Down** (Quando a internet cair):
 
     -   Digite: `/ip route disable [find comment="LINK PROXXIMA"]`
 
-4.  Na aba **Up** (O que fazer quando a internet voltar):
+4.  Na aba **Up** (Quando a internet voltar):
 
     -   Digite: `/ip route enable [find comment="LINK PROXXIMA"]`
 
 * * * * *
 
-🛡️ 3. Configuração de NAT (Masquerade)
+🛡️ 5. Configuração de NAT (Masquerade)
 ---------------------------------------
-
-Para que os dispositivos naveguem por qualquer um dos links, é necessário que ambos tenham permissão de saída.
-
-### Configuração no Winbox:
 
 1.  Acesse **IP > Firewall > Aba NAT**.
 
-2.  Verifique se existem as duas regras de **Masquerade**:
+2.  Certifique-se de que existem as duas regras de saída para a **PAPELART**:
 
     -   **Regra 1:** Chain: `srcnat` | Out. Interface: `pppoe-cliente-proxxima` | Action: `masquerade`.
 
@@ -89,23 +123,18 @@ Para que os dispositivos naveguem por qualquer um dos links, é necessário que 
 
 1.  No Winbox, abra a janela **IP > Routes**.
 
-2.  Simule uma falha desconectando o cabo da **ether1**.
+2.  Simule uma falha desconectando o cabo da **ether1-link-proxxima**.
 
 3.  **O que deve acontecer:**
 
-    -   O Netwatch detectará a falha do ping.
+    -   O Netwatch detectará a falha.
 
     -   A rota com o comentário `LINK PROXXIMA` ficará desativada (itálico/cinza).
 
-    -   A rota `LINK UNITELL BKP` assumirá o status **AS** (Active Static) imediatamente.
+    -   A rota `LINK UNITELL BKP` (Distância 2) assumirá o status **AS** (Active Static) imediatamente.
 
-4.  Ao reconectar o cabo, o Netwatch reativará a rota principal e o tráfego voltará para a Proxxima automaticamente.
-
-> [!TIP]
+> [!TIP] 
 >
-> **Por que usar Comentários?**
+> **Por que usar Comentários?** 
 >
-> O Netwatch utiliza o comentário `LINK PROXXIMA` para identificar qual rota ele deve ligar ou desligar. Certifique-se de que o nome escrito no comentário da rota seja exatamente igual ao escrito no script do Netwatch.
-
-
-
+> O `Netwatch` utiliza o comentário `LINK PROXXIMA` para identificar qual rota ele deve ligar ou desligar. O nome no comentário deve ser idêntico ao comando inserido no Netwatch.
