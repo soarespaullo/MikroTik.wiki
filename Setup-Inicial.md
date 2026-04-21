@@ -78,7 +78,11 @@ Dependendo do seu provedor, a conexão será feita via **PPPoE** (`Usuário e Se
 
 1.  Vá em **PPP `+` PPPoE Client**.
 
-2.  **Aba General:** Nomeie como `pppoe-cliente-proxxima` e escolha a interface física (`ether1-link-proxxima`).
+2.  **Aba General:** 
+
+    -   **Name:** Nomeie como `pppoe-cliente-proxxima`.
+
+    -   **interface:** Escolha a interface física (ex: `ether1-link-proxxima`).
 
 3.  **Aba Dial Out:** Insira o **User** e **Password** fornecidos pelo seu provedor de internet.
 
@@ -146,7 +150,7 @@ A Bridge permite que o `MikroTik` funcione como um `Switch`, unindo várias port
 
 -   Na aba **Ports**, clique em `+`.
 
--   **Interface:** Selecione a porta (`ether5-rede-local`).
+-   **Interface:** Selecione a porta (ex: `ether5-rede-local`).
 
 -   **Bridge:** `REDE-SWITCH`.
 
@@ -166,7 +170,7 @@ A Bridge permite que o `MikroTik` funcione como um `Switch`, unindo várias port
 
 -   Vá em **IP → DHCP Server**.
 
--   Na aba **DHCP**, dê um clique duplo no servidor criado (`dhcp1`).
+-   Na aba **DHCP**, dê um clique duplo no servidor criado (ex: `dhcp1`).
 
 -   Mude o campo **Interface** para **REDE-SWITCH**.
 
