@@ -86,6 +86,32 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
 * * * * *
 
+### 🌐 4. Ativando o Link de Internet (DHCP)
+--------------------------------------------
+
+Caso seu provedor entregue a internet via DHCP (IP Automático), como um modem em modo roteador ou tecnologia fibra direta (DHCP).
+
+1.  Vá em **IP** ➜ **DHCP Client**.
+    
+2.  Clique no botão `+`.
+    
+3.  Na aba **DHCP**:
+    
+    *   **Interface:** Escolha a interface física onde o cabo do provedor está conectado (ex: ether1-link-proxxima-dhcp).
+        
+    *   **Add Default Route:** Garanta que esteja marcado como `yes` (ou `no` se você estiver configurando o [**Failover**]() manualmente).
+        
+4.  Clique em **Apply** e **OK**.
+    
+
+> [!NOTE]
+>
+> **Verifique o Status:**
+>
+> Observe a coluna **Status**. Se aparecer **bound**, significa que o MikroTik recebeu o endereço IP com sucesso e o link está ativo.
+
+* * * * *
+
 🛠️ 5. DNS, NAT e Navegação
 ---------------------------
 
