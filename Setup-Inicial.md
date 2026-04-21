@@ -69,8 +69,12 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
 * * * * *
 
-🌐 4. Ativando o Link de Internet (PPPoE)
------------------------------------------
+🌐 4. Configuração do Link de Internet (WAN)
+---------------------------------------------
+
+Dependendo do seu provedor, a conexão será feita via **PPPoE** (`Usuário e Senha`) ou **DHCP** (`IP Automático`). Escolha a opção que se aplica ao seu cenário:
+
+### **Opção A: Conexão via PPPoE**
 
 1.  Vá em **PPP `+` PPPoE Client**.
 
@@ -78,20 +82,18 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
 3.  **Aba Dial Out:** Insira o **User** e **Password** fornecidos pelo seu provedor de internet.
 
-4.  Garanta que **Add Default Route** esteja marcado.
+4.  Garanta que **Add Default Route** esteja marcado (ou deixe`desmarcado` se você estiver configurando o [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Recursivo) manualmente).
 
 > [!NOTE] 
 >
 > Verifique se o **status** na parte inferior da janela mostra `connected`.
 
-* * * * *
-
-🌐 4. Ativando o Link de Internet (DHCP)
+### **Opção B: Conexão via DHCP Client**
 --------------------------------------------
 
 Caso seu provedor entregue a internet via DHCP (IP Automático), como um modem em modo roteador ou tecnologia fibra direta (DHCP).
 
-1.  Vá em **IP** ➜ **DHCP Client**.
+1.  Vá em **IP** → **DHCP Client**.
     
 2.  Clique no botão `+`.
     
