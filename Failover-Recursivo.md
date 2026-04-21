@@ -26,7 +26,7 @@ O Failover baseia-se na **Distância**. O link com a menor distância é o prefe
 
     -   **Comment:** `LINK PROXXIMA`
 
-3.  Clique no botão **[ + ]** para o link de backup:
+3.  Clique no botão `+` para o link de backup:
 
     -   **Gateway:** `192.168.1.1` (IP do modem Unitell).
 
