@@ -72,7 +72,7 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 🌐 4. Ativando o Link de Internet (PPPoE)
 -----------------------------------------
 
-1.  Vá em **PPP > + > PPPoE Client**.
+1.  Vá em **PPP `+` PPPoE Client**.
 
 2.  **Aba General:** Nomeie como `pppoe-cliente-vivo` e escolha a interface física (ex: `ether1-link-vivo`).
 
