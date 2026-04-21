@@ -86,7 +86,7 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
 * * * * *
 
-### 🌐 4. Ativando o Link de Internet (DHCP)
+🌐 4. Ativando o Link de Internet (DHCP)
 --------------------------------------------
 
 Caso seu provedor entregue a internet via DHCP (IP Automático), como um modem em modo roteador ou tecnologia fibra direta (DHCP).
@@ -99,16 +99,14 @@ Caso seu provedor entregue a internet via DHCP (IP Automático), como um modem e
     
     *   **Interface:** Escolha a interface física onde o cabo do provedor está conectado (ex: ether1-link-proxxima-dhcp).
         
-    *   **Add Default Route:** Garanta que esteja marcado como `yes` (ou `no` se você estiver configurando o [**Failover**]() manualmente).
+    *   **Add Default Route:** Garanta que esteja marcado como `yes` (ou `no` se você estiver configurando o [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Recursivo) manualmente).
         
 4.  Clique em **Apply** e **OK**.
     
 
 > [!NOTE]
 >
-> **Verifique o Status:**
->
-> Observe a coluna **Status**. Se aparecer **bound**, significa que o MikroTik recebeu o endereço IP com sucesso e o link está ativo.
+> Verifique se o **Status** aparecer **bound**, se sim, significa que o `MikroTik` recebeu o endereço `IP` com sucesso e o link está ativo.
 
 * * * * *
 
