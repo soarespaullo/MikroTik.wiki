@@ -45,9 +45,9 @@ Para garantir que o Failover ocorra mesmo quando o PPPoE está "conectado" mas s
 
 1.  Acesse **Tools > Netwatch**.
 
-2.  Clique no botão **[ + ]** e configure na aba **Host**:
+2.  Clique no botão `+` e configure na aba **Host**:
 
-    -   **Host:** `202.12.27.33` (Um IP de confiança na internet).
+    -   **Host Monitorado:** `202.12.27.33` [(**DNS Root Server**)](https://www.iana.org/domains/root/servers).
 
     -   **Interval:** `00:00:15` (Testar a cada 15 segundos).
 
