@@ -48,8 +48,14 @@ Para garantir que o Failover ocorra mesmo quando o PPPoE está "conectado" mas s
 2.  Clique no botão `+` e configure na aba **Host**:
 
     -   **Host Monitorado:** `202.12.27.33` [(**DNS Root Server**)](https://www.iana.org/domains/root/servers).
+    
+    -   **Type:** `icmp`
 
     -   **Interval:** `00:00:15` (Testar a cada 15 segundos).
+
+    -   **Packet Count:** `20`
+
+    -   **Thr. Loss Count:** `5` 
 
 3.  Na aba **Down** (O que fazer quando a internet cair):
 
