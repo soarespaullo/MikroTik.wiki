@@ -11,7 +11,7 @@
 * 📡 [Netwatch](Netwatch-Automation)
 
 ### 📡 Redes & Links
-* 🔄 [Failover Netwatch](Failover-Recursivo)
+* 🔄 [Failover (Netwatch)](Failover-Recursivo)
 * 🌐 [PPPoE Client/Server](PPPoE-Setup)
 * ⚖️ [Load Balance PCC](Load-Balance)
 * 🚦 [Controle de Banda (Queues)](Bandwidth-Management)
