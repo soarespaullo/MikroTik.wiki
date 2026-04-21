@@ -13,7 +13,7 @@ Ao ligar o MikroTik pela primeira vez, um pop-up aparecerá. Clique sempre em **
 > [!IMPORTANT]
 > Se você esqueceu de clicar ou o roteador já veio configurado, faça o reset manual:
 >
-1.  Vá em **System > Reset Configuration**.
+1.  Vá em **System → Reset Configuration**.
 
 2.  Marque a opção **No Default Configuration**.
 
@@ -26,11 +26,11 @@ Ao ligar o MikroTik pela primeira vez, um pop-up aparecerá. Clique sempre em **
 
 Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
--   **Nome do Roteador:** Vá em **System > Identity** e dê um nome ao seu roteador (ex: `Borda-Principal`).
+-   **Nome do Roteador:** Vá em **System → Identity** e dê um nome ao seu roteador (ex: `Borda-Principal`).
 
 -   **Renomear Interfaces:** Vá em **Interfaces**. Dê um clique duplo na porta e renomeie para facilitar a identificação:
 
-    -   `ether1` → `ether1-link-vivo`
+    -   `ether1` → `ether1-link-proxxima`
 
     -   `ether5` → `ether5-rede-local`
 
@@ -41,15 +41,15 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
 ### **Definir o IP do Roteador:**
 
-1.  Vá em **IP > Addresses** e clique em `+`.
+1.  Vá em **IP → Addresses** e clique em `+`.
 
 2.  **Address:** `10.220.0.1/24`
 
-3.  **Interface:** `ether5-rede-local` (ou sua Bridge).
+3.  **Interface:** `ether5-rede-local`.
 
 ### **Criar o Servidor DHCP:**
 
-1.  Vá em **IP > DHCP Server** e clique no botão **DHCP Setup**.
+1.  Vá em **IP → DHCP Server** e clique no botão **DHCP Setup**.
 
 2.  Siga o assistente:
 
@@ -74,9 +74,9 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
 1.  Vá em **PPP `+` PPPoE Client**.
 
-2.  **Aba General:** Nomeie como `pppoe-cliente-vivo` e escolha a interface física (ex: `ether1-link-vivo`).
+2.  **Aba General:** Nomeie como `pppoe-cliente-proxxima` e escolha a interface física (`ether1-link-proxxima`).
 
-3.  **Aba Dial Out:** Insira o **User** e **Password** fornecidos pela operadora.
+3.  **Aba Dial Out:** Insira o **User** e **Password** fornecidos pelo seu provedor de internet.
 
 4.  Garanta que **Add Default Route** esteja marcado.
 
@@ -91,13 +91,13 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
 Para que os dispositivos da rede interna consigam navegar, precisamos de duas coisas:
 
-1.  **DNS do Sistema:** Vá em <kbd>IP</kbd> → <kbd>DNS</kbd> → <kbd>Servers</kbd> → `+`. E adicione `8.8.8.8` e `1.1.1.1`.
+1.  **DNS do Sistema:** Vá em **IP → DNS → Servers** → `+`. E adicione `8.8.8.8` e `1.1.1.1`.
 
-2.  **Regra de NAT:** Vá em <kbd>IP</kbd> → <kbd>Firewall</kbd> → <kbd>NAT</kbd> e clique em `+`.
+2.  **Regra de NAT:** Vá em **IP → Firewall → NAT** e clique em `+`.
 
     -   **Chain:** `srcnat`.
 
-    -   **Out. Interface:** `pppoe-cliente-vivo`.
+    -   **Out. Interface:** `pppoe-cliente-proxxima`.
 
     -   **Action:** `masquerade`.
 
@@ -120,7 +120,7 @@ A Bridge permite que o `MikroTik` funcione como um `Switch`, unindo várias port
 
 -   Na aba **Ports**, clique em `+`.
 
--   **Interface:** Selecione a porta (ex: `ether2-rede-local`).
+-   **Interface:** Selecione a porta (`ether5-rede-local`).
 
 -   **Bridge:** `REDE-SWITCH`.
 
@@ -128,7 +128,7 @@ A Bridge permite que o `MikroTik` funcione como um `Switch`, unindo várias port
 
 **3\. Migrar o IP Address para a Bridge:** Como o IP estava na `ether5`, precisamos movê-lo para a Bridge para que todas as portas respondam por ele.
 
--   Vá em **IP > Addresses**.
+-   Vá em **IP → Addresses**.
 
 -   Dê um clique duplo no IP `10.220.0.1/24`.
 
@@ -136,11 +136,11 @@ A Bridge permite que o `MikroTik` funcione como um `Switch`, unindo várias port
 
 -   Clique em **OK**.
 
-**4\. Migrar o DHCP Server para a Bridge:** Para que os dispositivos recebam IP em qualquer porta da Bridge:
+**4\. Migrar o DHCP Server para a Bridge:** Para que os dispositivos recebam `IP` em qualquer porta da Bridge:
 
--   Vá em **IP > DHCP Server**.
+-   Vá em **IP → DHCP Server**.
 
--   Na aba **DHCP**, dê um clique duplo no servidor criado (ex: `dhcp1`).
+-   Na aba **DHCP**, dê um clique duplo no servidor criado (`dhcp1`).
 
 -   Mude o campo **Interface** para **REDE-SWITCH**.
 
@@ -148,14 +148,16 @@ A Bridge permite que o `MikroTik` funcione como um `Switch`, unindo várias port
 
 > [!IMPORTANT]
 >
-> **Por que mudar?** Se o IP e o DHCP ficarem presos à `ether5`, as outras portas da Bridge (como a `ether2`) não conseguirão navegar ou entregar endereços aos dispositivos. Ao mudar para a interface **REDE-SWITCH**, você ativa a rede em todo o "Switch" virtual.
+> **Por que mudar?** 
+>
+> Se o `IP` e o `DHCP` ficarem presos à `ether5`, as outras portas da Bridge (como a `ether2, ether3, ether4`) não conseguirão navegar ou entregar endereços aos dispositivos. Ao mudar para a interface **REDE-SWITCH**, você ativa a rede em todo o "Switch" virtual.
 
 * * * * *
 
 🆙 7. Atualização do Sistema
 ----------------------------
 
-Mantenha seu MikroTik seguro e estável. Vá em **System > Packages** e clique em **Check For Updates**.
+Mantenha seu `MikroTik` seguro e estável. Vá em **System → Packages** e clique em **Check For Updates**.
 
 > [!NOTE] 
 >
