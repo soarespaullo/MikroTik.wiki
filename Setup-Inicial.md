@@ -82,7 +82,7 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
 > [!NOTE] 
 >
-> Verifique se o status na parte inferior da janela mostra `connected`.
+> Verifique se o **status** na parte inferior da janela mostra `connected`.
 
 * * * * *
 
@@ -106,7 +106,7 @@ Caso seu provedor entregue a internet via DHCP (IP Automático), como um modem e
 
 > [!NOTE]
 >
-> Verifique se o **Status** aparecer **bound**, se sim, significa que o `MikroTik` recebeu o endereço `IP` com sucesso e o link está ativo.
+> Verifique se o **status** na parte inferior da janela mostra **bound**.
 
 * * * * *
 
