@@ -1,98 +1,105 @@
-🔄 Guia: Failover Recursivo (Troca Automática de Link)
-======================================================
+🌐 Guia: Failover Automático (Redundância de Links)
+===================================================
 
-O Failover Recursivo resolve o problema do "link zumbi": quando o modem da operadora continua ligado (luzinha acesa), mas a internet parou de navegar.
+Este guia descreve como configurar a redundância de links na RB750Gr3, priorizando o link **Proxxima (PPPoE)** e assumindo o link **Unitell (DHCP)** automaticamente em caso de falha.
 
-* * * * *
+🛠️ 1. Estrutura de Rotas (Distância Administrativa)
+----------------------------------------------------
 
-🧭 1. O Conceito
-----------------
+O Failover baseia-se na **Distância**. O link com a menor distância é o preferencial.
 
-Em vez de apontar a sua rota padrão para o modem, nós a apontamos para um IP de confiança na internet (ex: `8.8.8.8`). Se o MikroTik parar de alcançar esse IP pelo Link 1, ele entende que a internet caiu e muda para o Link 2.
+-   **Link Principal (Proxxima):** Definido com `Distance: 1`.
 
-* * * * *
+-   **Link de Backup (Unitell):** Definido com `Distance: 2`.
 
-🛠️ 2. Passo a Passo (Via Winbox)
----------------------------------
+### Configuração no Winbox:
 
-Para este exemplo, vamos considerar:
+1.  Acesse o menu **IP > Routes**.
 
--   **Link 1 (Principal):** PPPoE ou IP Fixo.
+2.  Clique no botão **[ + ]** para o link principal:
 
--   **Link 2 (Reserva):** DHCP Client ou outra interface.
+    -   **Gateway:** `pppoe-cliente-proxxima`
 
-### **Passo 1: Criar a "Rota de Checagem" (Host Alvo)**
+    -   **Distance:** `1`
 
-Esta rota diz ao MikroTik: "Para chegar no IP 8.8.8.8, use obrigatoriamente o Gateway do Link 1".
+    -   **Check Gateway:** `ping` (Isso faz o MikroTik testar o gateway constantemente).
 
-1.  Vá em **IP > Routes** e clique em **+**.
+    -   **Comment:** `LINK PROXXIMA`
 
-2.  **Dst. Address:** `8.8.8.8` (DNS do Google).
+3.  Clique no botão **[ + ]** para o link de backup:
 
-3.  **Gateway:** Digite o IP do gateway da sua operadora ou selecione a interface do Link 1 (ex: `pppoe-out1`).
+    -   **Gateway:** `192.168.1.1` (IP do modem Unitell).
 
-4.  **Check Gateway:** `ping` (Isso é o que faz a mágica acontecer).
+    -   **Distance:** `2`
 
-5.  **Distance:** `1`.
-
-6.  Clique em **OK**.
-
-### **Passo 2: Criar a Rota Padrão Recursiva**
-
-Agora, em vez de apontar a internet para a operadora, apontamos para o IP que acabamos de criar.
-
-1.  Clique em **+** novamente.
-
-2.  **Dst. Address:** `0.0.0.0/0`.
-
-3.  **Gateway:** `8.8.8.8` (Sim, você aponta para o IP do Google).
-
-4.  **Target Scope:** `30` (Obrigatório para o MikroTik "procurar" o gateway da rota anterior).
-
-5.  **Distance:** `1`.
-
-6.  Clique em **OK**.
-
-### **Passo 3: Criar a Rota do Link Reserva**
-
-Agora criamos a rota para o Link 2, que assumirá se o Link 1 falhar.
-
-1.  Clique em **+** novamente.
-
-2.  **Dst. Address:** `0.0.0.0/0`.
-
-3.  **Gateway:** Digite o IP do gateway do Link 2 ou selecione a interface.
-
-4.  **Distance:** `2` (O número maior garante que esta rota só funcione se a de distância 1 cair).
-
-5.  Clique em **OK**.
+    -   **Comment:** `LINK UNITELL BKP`
 
 * * * * *
 
-🧐 3. Como testar?
-------------------
+🛰️ 2. Monitoramento Ativo com Netwatch
+---------------------------------------
 
-1.  Vá na janela **IP > Routes**.
+Para garantir que o Failover ocorra mesmo quando o PPPoE está "conectado" mas sem internet, usamos o **Netwatch**. Ele monitora um IP externo e desativa a rota principal se o ping falhar.
 
-2.  Você verá a rota `0.0.0.0/0` via `8.8.8.8` como **Active (AS)**.
+### Configuração no Winbox:
 
-3.  Se você desconectar o cabo do Link 1 (ou a internet dele cair), a rota do Google (`8.8.8.8`) ficará azul/inválida porque o ping falhou.
+1.  Acesse **Tools > Netwatch**.
 
-4.  Automaticamente, a rota de **Distance 2** ficará preta (Ativa), e sua rede voltará a navegar pelo Link reserva em poucos segundos.
+2.  Clique no botão **[ + ]** e configure na aba **Host**:
+
+    -   **Host:** `202.12.27.33` (Um IP de confiança na internet).
+
+    -   **Interval:** `00:00:15` (Testar a cada 15 segundos).
+
+3.  Na aba **Down** (O que fazer quando a internet cair):
+
+    -   Digite: `/ip route disable [find comment="LINK PROXXIMA"]`
+
+4.  Na aba **Up** (O que fazer quando a internet voltar):
+
+    -   Digite: `/ip route enable [find comment="LINK PROXXIMA"]`
 
 * * * * *
 
-⚠️ Observações Importantes
---------------------------
+🛡️ 3. Configuração de NAT (Masquerade)
+---------------------------------------
 
--   **DNS:** Certifique-se de que o MikroTik tenha DNS configurado (**IP > DNS**) para que ele continue resolvendo nomes após a troca.
+Para que os dispositivos naveguem por qualquer um dos links, é necessário que ambos tenham permissão de saída.
 
--   **Scope e Target Scope:** A regra básica é: a rota padrão deve ter o **Target Scope** igual ou maior que o **Scope** da rota de checagem. No RouterOS v7, o padrão `30` costuma funcionar bem.
+### Configuração no Winbox:
 
--   **IP de Checagem:** Use IPs confiáveis que respondam a ping (8.8.8.8, 8.8.4.4, 1.1.1.1).
+1.  Acesse **IP > Firewall > Aba NAT**.
+
+2.  Verifique se existem as duas regras de **Masquerade**:
+
+    -   **Regra 1:** Chain: `srcnat` | Out. Interface: `pppoe-cliente-proxxima` | Action: `masquerade`.
+
+    -   **Regra 2:** Chain: `srcnat` | Out. Interface: `ether2-link-unitell-dhcp` | Action: `masquerade`.
 
 * * * * *
 
-> [!TIP] 
+🔍 Como testar?
+---------------
+
+1.  No Winbox, abra a janela **IP > Routes**.
+
+2.  Simule uma falha desconectando o cabo da **ether1**.
+
+3.  **O que deve acontecer:**
+
+    -   O Netwatch detectará a falha do ping.
+
+    -   A rota com o comentário `LINK PROXXIMA` ficará desativada (itálico/cinza).
+
+    -   A rota `LINK UNITELL BKP` assumirá o status **AS** (Active Static) imediatamente.
+
+4.  Ao reconectar o cabo, o Netwatch reativará a rota principal e o tráfego voltará para a Proxxima automaticamente.
+
+> [!TIP]
 >
->**Dica:** Se o seu Link 1 for **PPPoE**, desmarque a opção **Add Default Route** nas configurações da interface PPPoE, caso contrário ela criará uma rota automática que pode atrapalhar o seu Failover manual.
+> **Por que usar Comentários?**
+>
+> O Netwatch utiliza o comentário `LINK PROXXIMA` para identificar qual rota ele deve ligar ou desligar. Certifique-se de que o nome escrito no comentário da rota seja exatamente igual ao escrito no script do Netwatch.
+
+
+
