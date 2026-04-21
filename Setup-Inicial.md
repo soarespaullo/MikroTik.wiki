@@ -91,9 +91,9 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
 Para que os dispositivos da rede interna consigam navegar, precisamos de duas coisas:
 
-1.  **DNS do Sistema:** Vá em **IP > DNS**. Adicione `8.8.8.8` e `1.1.1.1`. Marque **Allow Remote Requests**.
+1.  **DNS do Sistema:** Vá em <kbd>IP</kbd> → <kbd>DNS</kbd> → <kbd>Servers</kbd> → `+`. E adicione `8.8.8.8` e `1.1.1.1`.
 
-2.  **Regra de NAT:** Vá em **IP > Firewall > NAT** e clique em `+`.
+2.  **Regra de NAT:** Vá em <kbd>IP</kbd> → <kbd>Firewall</kbd> → <kbd>NAT</kbd> e clique em `+`.
 
     -   **Chain:** `srcnat`.
 
