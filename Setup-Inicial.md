@@ -103,7 +103,7 @@ Caso seu provedor entregue a internet via DHCP (IP Automático), como um modem e
     
 3.  Na aba **DHCP**:
     
-    *   **Interface:** Escolha a interface física onde o cabo do provedor está conectado (ex: ether1-link-proxxima-dhcp).
+    *   **Interface:** Escolha a interface física onde o cabo do provedor está conectado (ex: `ether1-link-proxxima-dhcp`).
         
     *   **Add Default Route:** Garanta que esteja marcado como `yes` (ou `no` se você estiver configurando o [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Recursivo) manualmente).
         
