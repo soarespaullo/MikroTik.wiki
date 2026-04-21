@@ -51,4 +51,6 @@ Ao ativar o Cloud, seu roteador ganha um "nome" na internet. Para sua segurança
 
 > [!NOTE]
 >
-> **Status:** Se o campo status mostrar `updated`, significa que o nome já está funcionando. Se mostrar `Router is behind NAT`, significa que seu MikroTik está recebendo um IP privado da operadora (**CGNAT**), e o acesso remoto direto pode não funcionar sem uma **VPN**.
+> **Verificação de Conectividade:** `Observe as mensagens no rodapé da janela`:
+>
+> Se mostrar `updated`, significa que o nome já está funcionando. Se mostrar `Router is behind NAT`, significa que seu MikroTik está recebendo um IP privado da operadora (**CGNAT**), e o acesso remoto direto pode não funcionar sem uma **VPN**.
