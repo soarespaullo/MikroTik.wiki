@@ -106,7 +106,7 @@ Caso seu provedor entregue a internet via DHCP (IP Automático), como um modem e
 
 > [!NOTE]
 >
-> Verifique se o **status** na parte inferior da janela mostra **bound**.
+> Verifique se o **status** na parte inferior da janela mostra `bound`.
 
 * * * * *
 
