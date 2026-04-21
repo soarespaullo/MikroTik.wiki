@@ -61,11 +61,11 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 
     -   **DNS Servers:** `8.8.8.8` e `1.1.1.1`.
 
-    -   **Lease Time:** `00:10:00`.
+    -   **Lease Time:** `00:30:00`.
 
 > [!TIP]
 >
-> O **Lease Time** (10 minutos) é o tempo que o IP fica reservado para o dispositivo. Em redes com muita rotatividade, tempos curtos são melhores; em redes fixas, você pode aumentar para `08:00:00` (8 horas).
+> O **Lease Time** (30 minutos) é o tempo que o IP fica reservado para o dispositivo. Em redes com muita rotatividade, tempos curtos são melhores; em redes fixas, você pode aumentar para `08:00:00` (8 horas).
 
 * * * * *
 
