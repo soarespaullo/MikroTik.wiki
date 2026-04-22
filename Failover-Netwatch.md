@@ -21,7 +21,7 @@ Para que o Failover funcione, o MikroTik não pode gerenciar as rotas sozinho. P
 
 ### Passo 1: Tornar a Rota Manual (Copy)
 
-1.  Acesse **IP > Routes**.
+1.  Acesse **IP → Routes**.
 
 2.  Localize a rota default do **Link 1** (aquela com `Dst. Address: 0.0.0.0/0` e que tem um **D** de dinâmica ao lado).
 
@@ -37,7 +37,7 @@ Para que o Failover funcione, o MikroTik não pode gerenciar as rotas sozinho. P
 
 Agora precisamos dizer ao MikroTik para não criar mais as rotas dinâmicas:
 
-1.  Vá em **PPP > Interfaces** (para o link Proxxima) ou **IP > DHCP Client** (para o link Unitell).
+1.  Vá em **PPP → Interfaces** (para o link Proxxima) ou **IP → DHCP Client** (para o link Unitell).
 
 2.  Dê dois cliques na interface (ex: `pppoe-cliente-proxxima`).
 
@@ -60,7 +60,7 @@ Agora precisamos dizer ao MikroTik para não criar mais as rotas dinâmicas:
 
 Esta rota força o MikroTik a testar o IP de destino exclusivamente através do link principal, evitando falsos positivos.
 
-1.  Acesse o menu **IP > Routes** e clique no botão `+`.
+1.  Acesse o menu **IP → Routes** e clique no botão `+`.
 
 2.  Na aba **General**, preencha:
 
@@ -81,7 +81,7 @@ Esta rota força o MikroTik a testar o IP de destino exclusivamente através do 
 
 O Netwatch monitora o IP externo e desativa a rota principal se o ping falhar.
 
-1.  Acesse **Tools > Netwatch** e clique no botão `+`.
+1.  Acesse **Tools → Netwatch** e clique no botão `+`.
 
 2.  Na aba **Host**:
 
@@ -108,7 +108,7 @@ O Netwatch monitora o IP externo e desativa a rota principal se o ping falhar.
 🛡️ 5. Configuração de NAT (Masquerade)
 ---------------------------------------
 
-1.  Acesse **IP > Firewall > Aba NAT**.
+1.  Acesse **IP → Firewall > Aba NAT**.
 
 2.  Certifique-se de que existem as duas regras de saída para a **PAPELART**:
 
@@ -121,7 +121,7 @@ O Netwatch monitora o IP externo e desativa a rota principal se o ping falhar.
 🔍 Como testar?
 ---------------
 
-1.  No Winbox, abra a janela **IP > Routes**.
+1.  No Winbox, abra a janela **IP → Routes**.
 
 2.  Simule uma falha desconectando o cabo da **ether1-link-proxxima**.
 
