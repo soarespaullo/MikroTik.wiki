@@ -7,9 +7,9 @@ O **Scheduler** (Agendador) é a ferramenta do MikroTik que permite executar scr
 
 Para automatizar qualquer tarefa, como o backup por e-mail ou a atualização de DDNS, siga estes passos:
 
-1.  No menu lateral do Winbox, vá em **System** > **Scheduler**.
+1.  No menu lateral do Winbox, vá em **System** → **Scheduler**.
 
-2.  Clique no botão **+** (Add) para criar um novo agendamento.
+2.  Clique no botão `+` (Add) para criar um novo agendamento.
 
 3.  Preencha os campos principais:
 
@@ -67,4 +67,4 @@ Após configurar, você pode acompanhar se o agendamento está funcionando na pr
 
 > [!TIP]
 >
-> **Dica de Ouro:** Sempre teste o seu Script manualmente no menu **System > Scripts** clicando em **Run Script** antes de agendá-lo. Se ele não funcionar manualmente, o agendamento também não funcionará.
+> Sempre teste o seu Script manualmente no menu **System → Scripts** clicando em **Run Script** antes de agendá-lo. Se ele não funcionar manualmente, o agendamento também não funcionará.
