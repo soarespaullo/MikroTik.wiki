@@ -33,12 +33,7 @@ Aqui você coloca o comando ou o nome do script que deve rodar no momento da fal
 
 -   **Exemplo (Aviso no Log):**
 
-    Fragmento do código
-
-    ```
-    /log error "LINK PRINCIPAL FORA DO AR!"
-
-    ```
+    `/log error "LINK PRINCIPAL FORA DO AR!"`
 
 ### **Aba Up (O que fazer quando voltar):**
 
@@ -46,12 +41,7 @@ Aqui você coloca o que deve acontecer quando a conexão for restabelecida.
 
 -   **Exemplo (Aviso no Log):**
 
-    Fragmento do código
-
-    ```
-    /log warning "LINK PRINCIPAL RESTABELECIDO!"
-
-    ```
+    `/log warning "LINK PRINCIPAL RESTABELECIDO!"`
 
 * * * * *
 
