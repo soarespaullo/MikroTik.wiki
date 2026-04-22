@@ -8,9 +8,9 @@ O Netwatch permite que o roteador "tome decisões" sozinho baseado na conectivid
 🛠️ 1. Como Criar um Monitoramento (Winbox)
 -------------------------------------------
 
-1.  No menu lateral, vá em **Tools** > **Netwatch**.
+1.  No menu lateral, vá em **Tools** → **Netwatch**.
 
-2.  Clique no botão **+** (Add).
+2.  Clique no botão `+` (Add).
 
 3.  Na aba **Host**, preencha:
 
@@ -58,7 +58,7 @@ Aqui você coloca o que deve acontecer quando a conexão for restabelecida.
 🤖 3. Exemplo Prático: Notificação no Telegram
 ----------------------------------------------
 
-Se você já seguiu o tutorial de **Bot do Telegram**, pode integrar o Netwatch para receber alertas no celular:
+Se você já seguiu o tutorial de [**Bot do Telegram**](https://github.com/soarespaullo/MikroTik/wiki/Telegram-Bot-Setup), pode integrar o Netwatch para receber alertas no celular:
 
 **Na aba Down:**
 
@@ -102,4 +102,4 @@ Não monitore um IP que pode bloquear pings ou que seja instável por natureza. 
 
 > [!TIP]
 >
->**Uso Avançado:** O Netwatch é muito usado em cenários de **Failover**, onde ele desativa uma rota principal (`/ip route disable [find comment="rota1"]`) quando o link cai, forçando o roteador a usar o link reserva.
+> **Uso Avançado:** O Netwatch é muito usado em cenários de [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Netwatch), onde ele desativa uma rota principal (`/ip route disable [find comment="rota1"]`) quando o link cai, forçando o roteador a usar o link reserva.
