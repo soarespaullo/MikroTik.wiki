@@ -1,7 +1,7 @@
 🌐 Guia: PPPoE Client e PPPoE Server
 ====================================
 
-O protocolo PPPoE (*Point-to-Point Protocol over Ethernet*) é o padrão mais utilizado por provedores para autenticação de usuários, permitindo controle de banda e entrega de IP de forma organizada.
+O protocolo PPPoE (**Point-to-Point Protocol over Ethernet**) é o padrão mais utilizado por provedores para autenticação de usuários, permitindo controle de banda e entrega de IP de forma organizada.
 
 * * * * *
 
