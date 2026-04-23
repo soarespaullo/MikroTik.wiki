@@ -233,8 +233,9 @@ O MikroTik vem com várias "`portas`" abertas por padrão que você não vai usa
 1.  Vá em **IP** → **Services**.
     
 2.  Selecione e clique no `X` **(botão vermelho)** para desativar:
+2.  Clique no botão **Disable** (`ícone cinza de Pause`) para desabilitá-los.
     
-    *   `api`, a`pi-ssl`, `ftp`, `telnet`, `www` (acesso via navegador).
+    *   `api`, `api-ssl`, `ftp`, `telnet`, `www` (acesso via navegador).
         
 3.  **Mantenha apenas:**
     
