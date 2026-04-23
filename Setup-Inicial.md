@@ -222,3 +222,25 @@ Nunca use o usuário `admin` sem senha.
 4.  **Password:** Digite uma senha forte.
 
 5.  Após criar o seu, desative ou remova o usuário `admin` padrão.
+
+### 🛡️ 9. Desativar Serviços Desnecessários
+-------------------------------------------
+
+O MikroTik vem com várias "`portas`" abertas por padrão que você não vai usar e que podem ser alvos de ataques.
+
+1.  Vá em **IP** → **Services**.
+    
+2.  Selecione e clique no `X` **(botão vermelho)** para desativar:
+    
+    *   `api`, a`pi-ssl`, `ftp`, `telnet`, `www` (acesso via navegador).
+        
+3.  **Mantenha apenas:**
+    
+    *   `winbox` (para configurar) e `ssh` (caso precise de acesso remoto via terminal).
+        
+
+> [!TIP]
+>
+> Você pode mudar a porta do winbox (`padrão 8291`) para uma porta aleatória (ex: `54321`) para dificultar a vida de invasores.
+
+* * * * *
