@@ -12,7 +12,7 @@ O protocolo PPPoE (*Point-to-Point Protocol over Ethernet*) é o padrão mais ut
 
 ### Passo a Passo (Winbox):
 
-1.  Vá em **Interfaces** e clique no botão **+** (Add).
+1.  Vá em **Interfaces** e clique no botão `+`.
 
 2.  Selecione **PPPoE Client**.
 
@@ -47,7 +47,7 @@ O protocolo PPPoE (*Point-to-Point Protocol over Ethernet*) é o padrão mais ut
 
 ### Passo 1: Criar o Pool de IPs
 
-1.  Vá em **IP** > **Pool**. Clique em **+**.
+1.  Vá em **IP** > **Pool**. Clique em `+`.
 
 2.  **Name**: `pool-pppoe`
 
@@ -55,7 +55,7 @@ O protocolo PPPoE (*Point-to-Point Protocol over Ethernet*) é o padrão mais ut
 
 ### Passo 2: Criar o Perfil (Profile)
 
-1.  Vá em **PPP** > **Profiles**. Clique em **+**.
+1.  Vá em **PPP** → **Profiles**. Clique em `+`.
 
 2.  **Name**: `perfil-cliente`
 
@@ -67,7 +67,7 @@ O protocolo PPPoE (*Point-to-Point Protocol over Ethernet*) é o padrão mais ut
 
 ### Passo 3: Criar o Servidor
 
-1.  Na aba **PPP** > **PPPoE Service**, clique em **+**.
+1.  Na aba **PPP** → **PPPoE Service**, clique em `+`.
 
 2.  **Service Name**: `servidor-meu-provedor`
 
@@ -79,7 +79,7 @@ O protocolo PPPoE (*Point-to-Point Protocol over Ethernet*) é o padrão mais ut
 
 ### Passo 4: Criar os Usuários (Secrets)
 
-1.  Na aba **PPP** > **Secrets**, clique em **+**.
+1.  Na aba **PPP** → **Secrets**, clique em `+`.
 
 2.  **Name**: `joao_silva`
 
@@ -96,10 +96,10 @@ O protocolo PPPoE (*Point-to-Point Protocol over Ethernet*) é o padrão mais ut
 
 | **Função** | **O que faz?** | **Onde configurar?** |
 | --- | --- | --- |
-| **Client** | Conecta na operadora. | `Interfaces` > `PPPoE Client` |
-| **Server** | Cria a autenticação local. | `PPP` > `PPPoE Service` |
-| **Secret** | Cadastro de usuário/senha. | `PPP` > `Secrets` |
-| **Profile** | Regras de velocidade e IP. | `PPP` > `Profiles` |
+| **Client** | Conecta na operadora. | `Interfaces` → `PPPoE Client` |
+| **Server** | Cria a autenticação local. | `PPP` → `PPPoE Service` |
+| **Secret** | Cadastro de usuário/senha. | `PPP` → `Secrets` |
+| **Profile** | Regras de velocidade e IP. | `PPP` → `Profiles` |
 
 * * * * *
 
@@ -108,6 +108,6 @@ O protocolo PPPoE (*Point-to-Point Protocol over Ethernet*) é o padrão mais ut
 
 -   **MTU:** O padrão PPPoE é **1492**. Se os sites demorarem a carregar ou algumas imagens não abrirem, verifique se o MTU está correto no Client.
 
--   **Firewall NAT:** Se você criou um **PPPoE Server**, não esqueça de adicionar uma regra de Masquerade em `IP > Firewall > NAT` para que seus clientes consigam navegar na internet.
+-   **Firewall NAT:** Se você criou um **PPPoE Server**, não esqueça de adicionar uma regra de Masquerade em `IP → Firewall → NAT` para que seus clientes consigam navegar na internet.
 
 -   **Interface:** Nunca coloque um PPPoE Server em uma interface que já tenha um DHCP Server rodando sem os devidos cuidados, para evitar conflitos de rede.
