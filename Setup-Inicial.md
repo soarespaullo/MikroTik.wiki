@@ -254,10 +254,14 @@ Para que os logs e agendamentos funcionem, o roteador precisa manter a hora cert
 
 1.  Vá em **System** → **SNTP Client**.
     
-2.  Marque `Enabled`.
+2.  Marque a caixa `Enabled`.
     
-3.  Em **Server DNS Names**, adicione: `a.st1.ntp.br` e `b.st1.ntp.br`.
+3. No campo **NTP Servers**, clique no `+` adicione os seguintes servidores:
+
+    -   `a.st1.ntp.br`
+
+    -   `b.st1.ntp.br`
     
-4.  Vá em **System** → **Clock** e confirme se o **Time Zone** está como `America/Sao_Paulo`.
+4.  Vá em **System** → **Clock** e confirme se o **Time Zone Name** está como `America/Sao_Paulo`.
 
 * * * * *
