@@ -231,8 +231,7 @@ Nunca use o usuário `admin` sem senha.
 O MikroTik vem com várias "`portas`" abertas por padrão que você não vai usar e que podem ser alvos de ataques.
 
 1.  Vá em **IP** → **Services**.
-    
-2.  Selecione e clique no `X` **(botão vermelho)** para desativar:
+
 2.  Clique no botão **Disable** (`ícone cinza de Pause`) para desabilitá-los.
     
     *   `api`, `api-ssl`, `ftp`, `telnet`, `www` (acesso via navegador).
@@ -245,5 +244,20 @@ O MikroTik vem com várias "`portas`" abertas por padrão que você não vai usa
 > [!TIP]
 >
 > Você pode mudar a porta do winbox (`padrão 8291`) para uma porta aleatória (ex: `54321`) para dificultar a vida de invasores.
+
+* * * * *
+
+⏰ 10. Ajuste de Horário (NTP)
+-------------------------------
+
+Para que os logs e agendamentos funcionem, o roteador precisa manter a hora certa mesmo se for reiniciado.
+
+1.  Vá em **System** → **SNTP Client**.
+    
+2.  Marque `Enabled`.
+    
+3.  Em **Server DNS Names**, adicione: `a.st1.ntp.br` e `b.st1.ntp.br`.
+    
+4.  Vá em **System** → **Clock** e confirme se o **Time Zone** está como `America/Sao_Paulo`.
 
 * * * * *
