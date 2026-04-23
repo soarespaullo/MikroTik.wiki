@@ -80,7 +80,7 @@ Dependendo do seu provedor, a conexão será feita via **PPPoE** (`Usuário e Se
 
 ### **Opção A: Conexão via PPPoE**
 
-Caso seu provedor exija autenticação (`Usuário` e `Senha`), como um modem em modo bridge ou tecnologia de fibra que utiliza o protocolo (`PPPoE`).
+> Caso seu provedor exija autenticação (`Usuário` e `Senha`), como um modem em modo bridge ou tecnologia de fibra que utiliza o protocolo (`PPPoE`).
 
 1.  Vá em **PPP `+` PPPoE Client**.
 
@@ -100,7 +100,7 @@ Caso seu provedor exija autenticação (`Usuário` e `Senha`), como um modem em 
 
 ### **Opção B: Conexão via DHCP Client**
 
-Caso seu provedor entregue a internet via DHCP (`IP Automático`), como um modem em modo roteador ou tecnologia fibra direta (`DHCP`).
+> Caso seu provedor entregue a internet via DHCP (`IP Automático`), como um modem em modo roteador ou tecnologia fibra direta (`DHCP`).
 
 1.  Vá em **IP** → **DHCP Client**.
     
