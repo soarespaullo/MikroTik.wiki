@@ -273,7 +273,7 @@ Existem dois tipos de arquivos que você deve gerar ao finalizar a configuraçã
 
 *   **Backup Binário (.backup):** Salva tudo, inclusive senhas. Use para restaurar no mesmo aparelho.
     
-    *   Vá em **Files** ➜ **Backup**.
+    *   Vá em **Files** → **Backup**.
         
 *   **Script de Exportação (.rsc):** Salva as configurações em texto. Ótimo para conferir o que foi feito.
     
