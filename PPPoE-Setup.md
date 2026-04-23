@@ -8,7 +8,7 @@ O protocolo PPPoE (*Point-to-Point Protocol over Ethernet*) é o padrão mais ut
 📥 1. PPPoE Client (Receber Internet)
 -------------------------------------
 
-*Use este método se você tem um link de internet que exige usuário e senha.*
+> *Use este método se você tem um link de internet que exige usuário e senha.*
 
 ### Passo a Passo (Winbox):
 
@@ -43,7 +43,7 @@ O protocolo PPPoE (*Point-to-Point Protocol over Ethernet*) é o padrão mais ut
 📤 2. PPPoE Server (Distribuir Internet)
 ----------------------------------------
 
-*Use este método se você quer criar usuários e senhas para quem se conecta ao seu MikroTik.*
+> *Use este método se você quer criar usuários e senhas para quem se conecta ao seu MikroTik.*
 
 ### Passo 1: Criar o Pool de IPs
 
