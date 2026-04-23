@@ -223,7 +223,9 @@ Nunca use o usuário `admin` sem senha.
 
 5.  Após criar o seu, desative ou remova o usuário `admin` padrão.
 
-### 🛡️ 9. Desativar Serviços Desnecessários
+* * * * *
+
+🛡️ 9. Desativar Serviços Desnecessários
 -------------------------------------------
 
 O MikroTik vem com várias "`portas`" abertas por padrão que você não vai usar e que podem ser alvos de ataques.
