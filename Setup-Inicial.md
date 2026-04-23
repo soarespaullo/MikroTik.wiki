@@ -265,3 +265,18 @@ Para que os logs e agendamentos funcionem, o roteador precisa manter a hora cert
 4.  Vá em **System** → **Clock** e confirme se o **Time Zone Name** está como `America/Sao_Paulo`.
 
 * * * * *
+
+🗄️ 11. Backup de Segurança
+--------------------------
+
+Existem dois tipos de arquivos que você deve gerar ao finalizar a configuração:
+
+*   **Backup Binário (.backup):** Salva tudo, inclusive senhas. Use para restaurar no mesmo aparelho.
+    
+    *   Vá em **Files** ➜ **Backup**.
+        
+*   **Script de Exportação (.rsc):** Salva as configurações em texto. Ótimo para conferir o que foi feito.
+    
+    *   Abra o **New Terminal** e digite: `export file=BKP_MIKROTIK`.
+
+* * * * *
