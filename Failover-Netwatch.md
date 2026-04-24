@@ -85,15 +85,15 @@ O Netwatch monitora o IP externo e desativa a rota principal se o ping falhar.
 
 2.  Na aba **Host**:
 
-    -   **Host:** `202.12.27.33`
+    -   **Host:** `202.12.27.33` — *`IP` de destino que será testado para validar a conexão*.
 
-    -   **Type:** `icmp`
+    -   **Type:** `icmp` — *Protocolo utilizado para o teste (`Ping padrão`)*.
 
-    -   **Interval:** `00:00:15`
+    -   **Interval:** `00:00:15` — *Tempo de espera entre cada ciclo de monitoramento*.
 
-    -   **Packet Count:** `20`
+    -   **Packet Count:** `20` — *Quantidade de pacotes enviados em cada teste para evitar falsos positivos*.
 
-    -   **Thr. Loss Count:** `5`
+    -   **Thr. Loss Count:** `5` — *Quantidade de falhas permitidas antes de considerar o link como caído*.
 
 3.  Na aba **Down** (Quando a internet cair):
 
