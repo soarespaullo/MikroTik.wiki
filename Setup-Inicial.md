@@ -96,7 +96,7 @@ Dependendo do seu provedor, a conexão será feita via **PPPoE** (`Usuário e Se
 
 > [!NOTE] 
 >
-> Verifique se o **status** na parte inferior da janela mostra `connected`.
+> Verifique se o **Status** na parte inferior da janela mostra `connected`.
 
 ### **Opção B: Conexão via DHCP Client**
 
@@ -117,7 +117,7 @@ Dependendo do seu provedor, a conexão será feita via **PPPoE** (`Usuário e Se
 
 > [!NOTE]
 >
-> Verifique se o **status** na parte inferior da janela mostra `bound`.
+> Verifique se o **Status** na parte inferior da janela mostra `bound`.
 
 * * * * *
 
