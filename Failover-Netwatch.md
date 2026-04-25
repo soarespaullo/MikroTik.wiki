@@ -68,8 +68,6 @@ Esta rota força o MikroTik a testar o IP de destino exclusivamente através do 
 
     -   **Gateway:** `pppoe-cliente-proxxima`
 
-    -   **Check Gateway:** `ping`
-
 3.  Clique em **Comment** e digite: `ROTA PARA MONITORAMENTO PROXXIMA`.
 
 4.  Clique em **Apply** e **OK**.
