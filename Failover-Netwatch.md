@@ -79,7 +79,14 @@ Esta rota força o MikroTik a testar o IP de destino exclusivamente através do 
 👁️ 4. Monitoramento Ativo com Netwatch
 ---------------------------------------
 
-O Netwatch monitora o IP externo e desativa a rota principal se o ping falhar.
+O Netwatch monitora o `IP` externo e desativa a rota principal se o ping falhar.
+
+Para um monitoramento preciso, recomendamos utilizar os IPs dos **Root Servers** (`servidores raiz da internet`), que garantem alta disponibilidade para o teste de conectividade.
+
+> [!TIP]
+>
+> Você pode consultar a lista completa de `IPs` dos **Root Servers** (de A a M) no site oficial da *IANA*: **[iana.org/domains/root/servers](https://www.iana.org/domains/root/servers)**.
+
 
 1.  Acesse **Tools → Netwatch** e clique no botão `+`.
 
