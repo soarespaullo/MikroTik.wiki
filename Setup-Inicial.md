@@ -250,7 +250,7 @@ O MikroTik vem com várias "`portas`" abertas por padrão que você não vai usa
 ⏰ 10. Ajuste de Horário (NTP)
 -------------------------------
 
-Para que os logs e agendamentos funcionem, o roteador precisa manter a hora certa mesmo se for reiniciado.
+Para que os logs, agendamentos e scripts funcionem corretamente, o roteador precisa manter a hora sincronizada. Utilizamos os servidores oficiais do projeto [**NTP.br**](https://ntp.br/).
 
 1.  Vá em **System** → **NTP Client**.
     
