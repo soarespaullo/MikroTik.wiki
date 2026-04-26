@@ -252,7 +252,7 @@ O MikroTik vem com várias "`portas`" abertas por padrão que você não vai usa
 
 Para que os logs e agendamentos funcionem, o roteador precisa manter a hora certa mesmo se for reiniciado.
 
-1.  Vá em **System** → **SNTP Client**.
+1.  Vá em **System** → **NTP Client**.
     
 2.  Marque a caixa `Enabled`.
     
