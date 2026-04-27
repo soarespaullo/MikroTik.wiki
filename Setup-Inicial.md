@@ -92,7 +92,7 @@ Dependendo do seu provedor, a conexão será feita via **PPPoE** (`Usuário e Se
 
 3.  **Aba Dial Out:** Insira o **User** e **Password** fornecidos pelo seu provedor de internet.
 
-4.  Garanta que **Add Default Route** esteja marcado (ou deixe`desmarcado` se você estiver configurando o [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Recursivo) manualmente).
+4.  Garanta que **Add Default Route** esteja marcado (ou deixe`desmarcado` se você estiver configurando o [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Netwatch) manualmente).
 
 > [!NOTE] 
 >
@@ -110,7 +110,7 @@ Dependendo do seu provedor, a conexão será feita via **PPPoE** (`Usuário e Se
     
     *   **Interface:** Escolha a interface física onde o cabo do provedor está conectado (ex: `ether1-link-proxxima-dhcp`).
         
-    *   **Add Default Route:** Garanta que esteja marcado como `yes` (ou `no` se você estiver configurando o [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Recursivo) manualmente).
+    *   **Add Default Route:** Garanta que esteja marcado como `yes` (ou `no` se você estiver configurando o [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Netwatch) manualmente).
         
 4.  Clique em **Apply** e **OK**.
     
@@ -128,11 +128,25 @@ Para que os dispositivos da rede interna consigam navegar, precisamos de duas co
 
 1.  **DNS do Sistema:** Vá em **IP → DNS → Servers** → `+`. E adicione `8.8.8.8` e `1.1.1.1`.
 
-2.  **Regra de NAT:** Vá em **IP → Firewall → NAT** e clique em `+`.
+2.  **Regra de NAT (Masquerade):** A regra de NAT "esconde" os  `IPs` da sua rede local atrás do `IP público` do link. Crie a regra de acordo com a sua conexão (ou ambas, se for usar [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Netwatch)):
+
+-   **Para Link PPPoE:**
+
+    -   Vá em **IP → Firewall → NAT** → Clique no `+`.
 
     -   **Chain:** `srcnat`.
 
     -   **Out. Interface:** `pppoe-cliente-proxxima`.
+
+    -   **Action:** `masquerade`.
+
+-   **Para Link DHCP (IP Automático):**
+
+    -   Vá em **IP → Firewall → NAT** → Clique no `+`.
+
+    -   **Chain:** `srcnat`.
+
+    -   **Out. Interface:** `ether1-link-proxxima-dhcp` (*Escolha a interface onde o cabo da internet está*).
 
     -   **Action:** `masquerade`.
 
