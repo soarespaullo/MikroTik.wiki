@@ -107,15 +107,6 @@ Para que o `MikroTik` verifique e atualize o IP automaticamente, precisamos cria
 5.  Clique em **Apply** e **OK**.
 
 
-🔍 Como testar?
----------------
-
-1.  No MikroTik, vá em **System → Scripts** e clique em **Run Script** manualmente.
-
-2.  Verifique o menu **Log**. Deve aparecer a mensagem: *"No-IP: Script de atualizacao rodado..."*.
-
-3.  No seu navegador (fora da rede local), tente acessar o seu Hostname (ex: `http://mikrotik-net.ddns.net`).
-
 > [!TIP] 
 >
 > **Atenção ao CGNAT!** Se o IP da sua interface PPPoE começar com `100.64.x.x`, o acesso remoto via DDNS comum não funcionará, pois você não possui um IP público real. Nesse caso, será necessário utilizar um serviço de Tunneling (como ZeroTier ou Tailscale) ou solicitar um IP público à operadora.
