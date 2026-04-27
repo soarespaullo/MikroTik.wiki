@@ -114,7 +114,7 @@ Para que o `MikroTik` verifique e atualize o IP automaticamente, precisamos cria
 
 2.  Verifique o menu **Log**. Deve aparecer a mensagem: *"No-IP: Script de atualizacao rodado..."*.
 
-3.  No seu navegador (fora da rede local), tente acessar o seu Hostname (ex: `http://papelart-net.ddns.net`).
+3.  No seu navegador (fora da rede local), tente acessar o seu Hostname (ex: `http://mikrotik-net.ddns.net`).
 
 > [!TIP] 
 >
