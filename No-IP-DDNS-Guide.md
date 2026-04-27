@@ -31,68 +31,64 @@ Como o `MikroTik` não possui um menu nativo para o `No-IP`, utilizamos um `scri
 
 Acesse **System → Scripts**, clique no `+` e nomeie como `atualizar-noip`. No campo **Source**, cole o código abaixo:
 
-Fragmento do código
-
 ```
-# Configurações do Usuário
-:local noipuser "SEU_EMAIL_AQUI"
-:local noippass "SUA_SENHA_AQUI"
-:local noiphost "SEU_HOSTNAME.ddns.net"
+# Atualizacao automatica do No-IP
+
+# Alterar as informacoes desta secao conforme os dados do seu login e host no-ip
+:local noipuser "USUARIO"
+:local noippass "SENHA"
+:local noiphost "HOSTNAME.DDNS.NET"
+
+# Nome da interface que devera ter o endereco IP vinculado ao host do no-ip
 :local inetinterface "pppoe-cliente-proxxima"
 
-# Pega o IP atual da interface de internet
-:local currentIP [/ip address get [/ip address find interface=$inetinterface] address];
-:set currentIP [:pick $currentIP 0 [:find $currentIP "/"]];
+:global previousIP
 
-# Envia a atualização para o servidor No-IP
-/tool fetch url="http://dynupdate.no-ip.com/nic/update?hostname=$noiphost&myip=$currentIP"\
-    user=$noipuser password=$noippass mode=http keep-result=no;
+:if ([/interface get $inetinterface value-name=running]) do={
+# Obtendo informacao sobre o IP atual
+   :local currentIP [/ip address get [find interface="$inetinterface" disabled=no] address]
+   :for i from=( [:len $currentIP] - 1) to=0 do={
+       :if ( [:pick $currentIP $i] = "/") do={ 
+           :set currentIP [:pick $currentIP 0 $i]
+       } 
+   }
 
-:log info "No-IP: Script de atualizacao rodado para o host $noiphost com o IP $currentIP";
+  :if ($currentIP != $previousIP) do={
+       :log info "No-IP: IP atual $currentIP diferente do IP anterior, atualizando."
+       :set previousIP $currentIP
+
+       # Enviando o novo IP via http
+       :log info "No-IP: Atualizando o host $noiphost"
+       /tool fetch mode=http user=$noipuser password=$noippass url="http://dynupdate.no-ip.com/nic/update\3Fhostname=$noiphost&myip=$currentIP" keep-result=no
+       :log info "No-IP: Host $noiphost atualizado no No-IP = $currentIP"
+   }
+} else={
+   :log info "No-IP: $inetinterface desconectada. Impossivel atualizar No-IP."
+}
 
 ```
 
-> **Important** No campo `inetinterface`, certifique-se de digitar o nome exato da sua interface de internet (ex: `pppoe-cliente-proxxima`).
+> [!IMPORTANT]
+> 
+> No campo `inetinterface`, certifique-se de digitar o nome exato da sua interface de internet (ex: `pppoe-cliente-proxxima`).
 
 * * * * *
 
 ⏰ 3. Agendamento da Verificação (Scheduler)
 -------------------------------------------
 
-Para que o MikroTik verifique e atualize o IP automaticamente, precisamos criar um agendamento.
+Para que o `MikroTik` verifique e atualize o IP automaticamente, precisamos criar um agendamento.
 
-1.  Acesse **System → Scheduler** e clique no **+**.
+1.  Acesse **System → Scheduler** e clique no `+`.
 
 2.  **Name:** `Check-NoIP`.
 
-3.  **Interval:** `00:05:00` (Verifica a cada 5 minutos).
+3.  **Interval:** `00:05:00` (*Verifica a cada 5 minutos*).
 
 4.  **On Event:** Digite o nome exato do script criado anteriormente: `atualizar-noip`.
 
 5.  Clique em **Apply** e **OK**.
 
-🛡️ 4. Liberação de Acesso (Firewall NAT)
------------------------------------------
-
-Para que o tráfego externo chegue ao serviço desejado (como o RustDesk ou Web), você deve redirecionar as portas. Acesse **IP → Firewall → Aba NAT** e clique no **+**.
-
--   **Aba General:**
-
-    -   **Chain:** `dstnat`
-
-    -   **Protocol:** `6 (tcp)`
-
-    -   **Dst. Port:** Porta que você quer abrir (ex: `80` para o MarkUp ou `21115-21119` para RustDesk).
-
-    -   **In. Interface:** `pppoe-cliente-proxxima`.
-
--   **Aba Action:**
-
-    -   **Action:** `dst-nat`
-
-    -   **To Addresses:** IP interno do seu servidor/PC.
-
-    -   **To Ports:** Porta interna do serviço.
 
 🔍 Como testar?
 ---------------
@@ -103,6 +99,8 @@ Para que o tráfego externo chegue ao serviço desejado (como o RustDesk ou Web)
 
 3.  No seu navegador (fora da rede local), tente acessar o seu Hostname (ex: `http://papelart-net.ddns.net`).
 
-> **Tip** **Atenção ao CGNAT!** Se o IP da sua interface PPPoE começar com `100.64.x.x`, o acesso remoto via DDNS comum não funcionará, pois você não possui um IP público real. Nesse caso, será necessário utilizar um serviço de Tunneling (como ZeroTier ou Tailscale) ou solicitar um IP público à operadora.
+> [!TIP] 
+>
+> **Atenção ao CGNAT!** Se o IP da sua interface PPPoE começar com `100.64.x.x`, o acesso remoto via DDNS comum não funcionará, pois você não possui um IP público real. Nesse caso, será necessário utilizar um serviço de Tunneling (como ZeroTier ou Tailscale) ou solicitar um IP público à operadora.
 
 * * * * *
