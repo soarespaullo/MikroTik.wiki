@@ -1,22 +1,26 @@
 🌐 Guia: DNS Dinâmico com No-IP (Acesso Remoto)
 ===============================================
 
-Este guia descreve como configurar o serviço de `DNS Dinâmico` do **No-IP** no MikroTik, permitindo o acesso remoto à rede (Winbox, VPN, RustDesk) mesmo quando o endereço IP fornecido pela operadora é dinâmico.
+Este guia descreve como configurar o serviço de `DNS Dinâmico` do **No-IP** no MikroTik, permitindo o acesso remoto à rede (`Winbox`, `VPN`, `Servidores`) mesmo quando o endereço **IP fornecido pela operadora é dinâmico**.
 
 🛠️ 1. Preparação no Portal No-IP
 ---------------------------------
 
 Antes de configurar o roteador, você deve criar a identidade do seu host.
 
-1.  Acesse o site [noip.com](https://www.noip.com) e crie sua conta.
+1.  Acesse o site [**No-IP**](https://www.noip.com) e crie sua conta.
 
-2.  Vá em **Dynamic DNS** → **No-IP Hostnames**.
+2.  Vá em **DDNS e Acesso Remoto/ou Gerenciar DNS** → **DNS Records**.
 
-3.  Clique em **Create Hostname**.
+3.  Clique em **Criar Hostname**.
 
 4.  Defina o nome (ex: `mikrotik-net`) e escolha um domínio (ex: `ddns.net`).
 
 5.  Guarde seu **E-mail**, **Senha** e o **Hostname** criado.
+
+> [!TIP]
+>
+> O uso de `DNS` é ideal para quem possui `IP Público Dinâmico`. Caso seu **IP esteja sob CGNAT**, o acesso externo não funcionará a menos que a operadora realize o "*rollback*" ou forneça um `IP público`.
 
 * * * * *
 
