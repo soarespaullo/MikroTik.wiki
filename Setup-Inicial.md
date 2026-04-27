@@ -128,7 +128,7 @@ Para que os dispositivos da rede interna consigam navegar, precisamos de duas co
 
 1.  **DNS do Sistema:** Vá em **IP → DNS → Servers** → `+`. E adicione `8.8.8.8` e `1.1.1.1`.
 
-2.  **Regra de NAT (Masquerade):** A regra de NAT "esconde" os  `IPs` da sua rede local atrás do `IP público` do link. Crie a regra de acordo com a sua conexão (ou ambas, se for usar [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Netwatch)):
+2.  **Regra de NAT (Masquerade):** A regra de `NAT` "*esconde*" os  `IPs` da sua rede local atrás do `IP público` do link. Crie a regra de acordo com a sua conexão (ou ambas, se for usar [**Failover**](https://github.com/soarespaullo/MikroTik/wiki/Failover-Netwatch)):
 
 -   **Para Link PPPoE:**
 
