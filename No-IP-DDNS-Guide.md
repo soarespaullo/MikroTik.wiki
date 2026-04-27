@@ -29,7 +29,24 @@ Antes de configurar o roteador, você deve criar a identidade do seu host.
 
 Como o `MikroTik` não possui um menu nativo para o `No-IP`, utilizamos um `script` para informar ao servidor qual é o seu `IP` atual toda vez que ele mudar.
 
-Acesse **System → Scripts**, clique no `+` e nomeie como `atualizar-noip`. No campo **Source**, cole o código abaixo:
+
+**Passo a passo:**
+
+1.  Acesse **System → Scripts** e clique no `+`.
+
+2.  **Name:** `atualizar-noip`.
+
+3.  **Policies (Permissões):** Por padrão, o `MikroTik` já deixa as caixas marcadas. Apenas certifique-se de que as permissões **read**, **write**, **test** e **policy** continuem selecionadas.
+
+    -   `read`: Permite que o script leia o seu IP nas interfaces.
+
+    -   `write`: Permite que o script salve o novo IP na variável.
+
+    -   `test`: Permite que o script use a ferramenta *Fetch* para falar com a internet.
+
+    -   `policy`: Necessário para scripts que alteram configurações do sistema.
+
+No campo **Source**, cole o código abaixo:
 
 ```
 # Atualizacao automatica do No-IP
