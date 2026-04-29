@@ -108,13 +108,13 @@ Para que o `MikroTik` verifique e atualize o IP automaticamente, precisamos cria
 
 6. As permissões (`Policies`) devem ser **idênticas** às que você marcou no `Script` para que o agendamento tenha autoridade para executá-lo.
 
-    -   `read` (para ler o IP da interface)
+    -   `read`: (para ler o IP da interface)
     
-    -   `write` (para atualizar a variável global)
+    -   `write`: (para atualizar a variável global)
     
-    -   `test` (para permitir que o comando *fetch* saia para a internet)
+    -   `test`: (para permitir que o comando *fetch* saia para a internet)
     
-    -   `policy` (para permitir a execução do script agendado)
+    -   `policy`: (para permitir a execução do script agendado)
 
 
 > [!TIP] 
