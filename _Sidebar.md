@@ -18,7 +18,7 @@
 * 📡 [Hotspot Setup](Hotspot-Guide)
 * 🌈 [VLAN (Segregação de Rede)](VLAN-Setup)
 
-### 🔒 Segurança
+### 🔒 Segurança & Acesso
 * 🔐 [VPN WireGuard](VPN-Access)
 * 🔑 [Device Mode (Fetch/Sched)](Device-Mode)
 * 🛡️ [Firewall Básico](Firewall-Rules)
@@ -28,8 +28,10 @@
 * 🚪 [Port Forwarding (Redirecionamento)](Port-Forwarding)
 * 🔄 [Hairpin NAT (Acesso Interno)](Hairpin-NAT)
 * ☁️ [IP Cloud (DDNS)](Cloud-DDNS)
-* 👤 [Gerenciamento de Usuários](Gerenciamento-de-Usuarios)
 * 🌐 [DNS Dinâmico (No-IP)](No-IP-DDNS-Guide)
+* 🦆 [DNS Dinâmico (DuckDNS)](DuckDNS-DDNS-Guide)
+* 👤 [Gerenciamento de Usuários](Gerenciamento-de-Usuarios)
+
 
 ### 🛠️ Manutenção
 * 💾 [Scripts de Backup](Backup-RSC)
