@@ -95,13 +95,21 @@ Para automação total, crie o agendamento:
 🔍 Como testar?
 ---------------
 
-1.  No Winbox, vá em **Files**.
+Para garantir que o script está rodando e se comunicando com o `DuckDNS`, siga esta ordem:
 
-2.  Clique em **Run Script** no menu de Scripts.
-
-3.  Observe a aba **Files**: os arquivos `ipstore.txt` (com seu IP) e `duckdns-result.txt` (com a resposta "OK" do servidor) devem aparecer.
-
-4.  Verifique o **Log**: você verá a confirmação da atualização em azul ou laranja.
+1.  **Execute o Script:** Vá em **System → Scripts**, selecione o `atualizar-duckdns` e clique no botão **Run Script**.
+    
+2.  **Verifique os Logs:** Acesse o menu **Log** na lateral esquerda.
+    
+    -   Se o IP for novo, você verá: `DuckDNS: Tentando atualizar...` seguido de `DuckDNS: Atualizado com sucesso!`.
+        
+3.  **Confira os Arquivos:** Vá no menu **Files**. Você deverá ver dois novos arquivos na lista:
+    
+    -   `ipstore.txt`: Contém o IP que o script salvou para comparação futura.
+        
+    -   `duckdns-result.txt`: Contém a resposta do site DuckDNS (deve estar escrito **OK** dentro dele).
+        
+4.  **Teste Externo:** Desconecte seu celular do Wi-Fi e tente acessar seu domínio (ex: `seu-subdominio.duckdns.org`) pelo navegador ou Winbox.
 
 * * * * *
 
