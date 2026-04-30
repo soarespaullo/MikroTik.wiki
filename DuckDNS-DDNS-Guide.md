@@ -8,11 +8,11 @@ O **DuckDNS** é um serviço gratuito que permite associar um nome fixo ao seu I
 
 1. Acesse o site oficial: [**duckdns.org**](https://www.duckdns.org/).
 
-2. Realize o Login: No topo da página, escolha o provedor de sua preferência para acessar o painel (você pode utilizar sua conta Google, GitHub, Twitter/X, Reddit ou Persona).
+2. Realize o Login: No topo da página, escolha o provedor de sua preferência para acessar o painel (você pode utilizar sua conta `Google`, `GitHub`, `Twitter/X`, `Reddit` ou `Persona`).
 
 3. No campo sub domain, escolha um nome para identificar sua rede (ex: minha-empresa) e clique em add domain.
 
-4. Localize e copie o seu Token (*um código alfanumérico único que aparece no topo da página*).ATENÇÃO: **Não compartilhe este código**, pois ele é a "*chave*" que permite ao `MikroTik` atualizar seu `IP`.
+4. Localize e copie o seu Token (*um código alfanumérico único que aparece no topo da página*). ATENÇÃO: **Não compartilhe este código**, pois ele é a "*chave*" que permite ao `MikroTik` atualizar seu `IP`.
 
 > [!NOTE]
 >
@@ -78,7 +78,7 @@ Este script monitora o IP e atualiza o servidor apenas se houver mudança, regis
 
 Para automação total, crie o agendamento:
 
-1.  Acesse **System → Scheduler** e clique no **+**.
+1.  Acesse **System → Scheduler** e clique no `+`.
 
 2.  **Name:** `Check-DuckDNS`.
 
