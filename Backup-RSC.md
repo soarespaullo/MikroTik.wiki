@@ -64,6 +64,12 @@ O Script:
 
 Vá em **System → Scripts**, cile em `+`, nomeie como backup_email e cole:
 
+> [!IMPORTANT] 
+>
+> **Configuração de Permissões (Policies):** Antes de salvar, você **deve** marcar as seguintes 7 permissões na aba **Policy**:
+
+-   `read`, `write`, `policy`, `test`, `sensitive`, `password` e `ftp`.
+
 ```
 /log warning "Iniciando Script de Backup."
 /log info "Criando o Arquivo de Backup."
