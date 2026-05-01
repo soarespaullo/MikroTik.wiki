@@ -10,7 +10,7 @@ O **DuckDNS** é um serviço gratuito que permite associar um nome fixo ao seu I
 
 2. Realize o Login: No topo da página, escolha o provedor de sua preferência para acessar o painel (você pode utilizar sua conta `Google`, `GitHub`, `Twitter/X`, `Reddit` ou `Persona`).
 
-3. No campo sub domain, escolha um nome para identificar sua rede (ex: minha-empresa) e clique em add domain.
+3. No campo `sub domain`, escolha um nome para identificar sua rede (ex: minha-empresa) e clique em `add domain`.
 
 4. Localize e copie o seu Token (*um código alfanumérico único que aparece no topo da página*). ATENÇÃO: **Não compartilhe este código**, pois ele é a "*chave*" que permite ao `MikroTik` atualizar seu `IP`.
 
@@ -23,7 +23,7 @@ O **DuckDNS** é um serviço gratuito que permite associar um nome fixo ao seu I
 📜 2. Script de Atualização
 ---------------------------
 
-Este script monitora o IP e atualiza o servidor apenas se houver mudança, registrando o sucesso ou erro no log.
+Este script monitora o `IP` e atualiza o servidor apenas se houver mudança, registrando o sucesso ou erro no log.
 
 **Passo a passo:**
 
