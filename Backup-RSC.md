@@ -66,9 +66,7 @@ O arquivo aparecerá na lista `Files` pronto para **DOWNLOAD**.
 
 Este script gera o arquivo de texto e envia para o seu e-mail com os dados da conexão (`IP PPPoE` e `Versão`).
 
-O Script:
-
-Vá em **System → Scripts**, cile em `+`, nomeie como **backup_email**.
+1. Vá em **System → Scripts**, cile em `+`, nomeie como **backup_email**.
 
 > [!IMPORTANT] 
 >
@@ -76,7 +74,7 @@ Vá em **System → Scripts**, cile em `+`, nomeie como **backup_email**.
 
 -   `read`, `write`, `policy`, `test`, `sensitive`, `password` e `ftp`.
 
-No campo **Source**, cole o seguinte script:
+2. No campo **Source**, cole o seguinte script:
 
 ```
 /log warning "Iniciando Script de Backup."
