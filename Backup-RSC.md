@@ -64,7 +64,7 @@ O arquivo aparecerá na lista `Files` pronto para **DOWNLOAD**.
 🤖 4. Automação: Backup por E-mail (Script v7)
 -----------------------------------------------
 
-Este script gera o arquivo de texto e envia para o seu e-mail com os dados da conexão (`IP PPPoE` e `Versão`).
+Este script gera o backup (`.rsc`) e envia por *e-mail* com o status completo: **IP (WAN/PPPoE), Uptime formatado, Modelo da RB e Versão**.
 
 1. Vá em **System → Scripts**, cile em `+`, nomeie como **backup_email**.
 
