@@ -66,7 +66,7 @@ O arquivo aparecerá na lista `Files` pronto para **DOWNLOAD**.
 
 Este script gera o backup (`.rsc`) e envia por *e-mail* com o status completo: **IP (WAN/PPPoE), Uptime formatado, Modelo da RB e Versão**.
 
-1. Vá em **System → Scripts**, cile em `+`, nomeie como **Bk-Mail**.
+1. Vá em **System → Scripts**, clique em `+`, nomeie como: **Bk-Mail**.
 
 > [!IMPORTANT] 
 >
