@@ -51,7 +51,13 @@ Uso: Ler as configurações ou migrar para outro modelo de MikroTik.
 /export terse file=config_manual
 ```
 
-O arquivo aparecerá na lista `Files` pronto para download.
+> [!NOTE]
+>
+> **O que é o `terse`?**
+>
+> Este parâmetro `remove quebras de linha e formata cada comando em uma única linha contínua`. Isso torna o arquivo de backup mais organizado para buscas e evita erros de sintaxe ao copiar e colar os comandos em outro `MikroTik`.
+
+O arquivo aparecerá na lista `Files` pronto para DOWNLOAD.
 
 * * * * * 
 
