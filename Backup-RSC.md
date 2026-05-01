@@ -103,24 +103,30 @@ Vá em **System → Scripts**, cile em `+`, nomeie como backup_email e cole:
 * * * * * 
 
 📅 5. Agendando o Envio Automático
------------------------------------
+----------------------------------
 
-Para que o script acima rode sozinho (ex: toda madrugada):
+Para que o script rode sozinho (ex: toda madrugada), precisamos de um agendamento com permissões administrativas completas.
 
-1. Vá em **System → Scheduler**.
+1.  Vá em **System → Scheduler** e clique em `+`.
 
-2. Clique em `+`.
+2.  **Name:** `Agendamento_Backup`.
 
-3. **Name**: `Agendamento_Backup`.
+3.  **Start Time:** `03:00:00`.
 
-4. **Start Time**: `03:00:00`.
+4.  **Interval:** `1d 00:00:00` (Executa uma vez por dia).
 
-5. **Interval**: `1d 00:00:00`.
+5.  **On Event:** Digite o nome exato do script: `backup_email`.
 
-6. **On Event**: `Digite o nome do script: backup_email`.
+6.  **Permissões (Policies)** Diferente de outros scripts, o de backup exige acesso a dados sensíveis. Na aba **Policy**, você **deve** marcar as seguintes caixas:
+
+    -   `read`, `write`, `policy`, `test`
+
+    -   `sensitive` (Obrigatório para exportar senhas e configurações)
+
+    -   `ftp` e `password`
+
+> [!CAUTION]
+>
+> As permissões marcadas aqui no **Scheduler** devem ser **exatamente as mesmas** que você marcou dentro do menu **System → Scripts**. Se o agendador tiver menos permissões que o script, o backup retornará o erro "`not enough permissions`".
 
 * * * * *
-
->[!CAUTION]
->
-> Sempre verifique na aba **Log** se o envio foi bem-sucedido. Se aparecer "Error sending e-mail", verifique suas credenciais em **Tools → Email**.
