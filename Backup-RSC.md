@@ -64,7 +64,7 @@ O arquivo aparecerá na lista `Files` pronto para **DOWNLOAD**.
 🤖 4. Automação: Backup por E-mail (Script v7)
 -----------------------------------------------
 
-Este script gera o arquivo de texto e envia para o seu e-mail com os dados da conexão (IP PPPoE e Versão).
+Este script gera o arquivo de texto e envia para o seu e-mail com os dados da conexão (`IP PPPoE` e `Versão`).
 
 O Script:
 
@@ -72,7 +72,7 @@ Vá em **System → Scripts**, cile em `+`, nomeie como backup_email e cole:
 
 > [!IMPORTANT] 
 >
-> **Configuração de Permissões (Policies):** Antes de salvar, você **deve** marcar as seguintes 7 permissões na aba **Policy**:
+> **Configuração de Permissões (Policies):** Antes de salvar, você **deve** marcar as seguintes permissões na aba **Policy**:
 
 -   `read`, `write`, `policy`, `test`, `sensitive`, `password` e `ftp`.
 
@@ -117,7 +117,7 @@ Vá em **System → Scripts**, cile em `+`, nomeie como backup_email e cole:
 📅 5. Agendando o Envio Automático
 ----------------------------------
 
-Para que o script rode sozinho (ex: toda madrugada), precisamos de um agendamento com permissões administrativas completas.
+Para que o script rode sozinho (ex: `toda madrugada`), precisamos de um agendamento com permissões administrativas completas.
 
 1.  Vá em **System → Scheduler** e clique em `+`.
 
