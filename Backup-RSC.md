@@ -68,13 +68,15 @@ Este script gera o arquivo de texto e envia para o seu e-mail com os dados da co
 
 O Script:
 
-Vá em **System → Scripts**, cile em `+`, nomeie como backup_email e cole:
+Vá em **System → Scripts**, cile em `+`, nomeie como **backup_email**.
 
 > [!IMPORTANT] 
 >
 > **Configuração de Permissões (Policies):** Antes de salvar, você **deve** marcar as seguintes permissões na aba **Policy**:
 
 -   `read`, `write`, `policy`, `test`, `sensitive`, `password` e `ftp`.
+
+No campo **Source**, cole o seguinte script:
 
 ```
 /log warning "Iniciando Script de Backup."
