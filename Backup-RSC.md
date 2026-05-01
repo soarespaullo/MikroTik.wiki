@@ -57,7 +57,7 @@ Uso: Ler as configurações ou migrar para outro modelo de MikroTik.
 >
 > Este parâmetro `remove quebras de linha e formata cada comando em uma única linha contínua`. Isso torna o arquivo de backup mais organizado para buscas e evita erros de sintaxe ao copiar e colar os comandos em outro `MikroTik`.
 
-O arquivo aparecerá na lista `Files` pronto para DOWNLOAD.
+O arquivo aparecerá na lista `Files` pronto para **DOWNLOAD**.
 
 * * * * * 
 
