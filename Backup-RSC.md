@@ -66,7 +66,7 @@ O arquivo aparecerá na lista `Files` pronto para **DOWNLOAD**.
 
 Este script gera o backup (`.rsc`) e envia por *e-mail* com o status completo: **IP (WAN/PPPoE), Uptime formatado, Modelo da RB e Versão**.
 
-1. Vá em **System → Scripts**, cile em `+`, nomeie como **backup_email**.
+1. Vá em **System → Scripts**, cile em `+`, nomeie como **Bk-Mail**.
 
 > [!IMPORTANT] 
 >
@@ -161,7 +161,7 @@ Para que o script rode sozinho (ex: `toda madrugada`), precisamos de um agendame
 
 4.  **Interval:** `1d 00:00:00` (Executa uma vez por dia).
 
-5.  **On Event:** Digite o nome exato do script: `backup_email`.
+5.  **On Event:** Digite o nome exato do script: `Bk-Mail`.
 
 6.  **Permissões (Policies)** Diferente de outros scripts, o de backup exige acesso a dados sensíveis. Na aba **Policy**, você **deve** marcar as seguintes caixas:
 
