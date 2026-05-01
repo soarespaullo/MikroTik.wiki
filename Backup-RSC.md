@@ -155,7 +155,7 @@ Para que o script rode sozinho (ex: `toda madrugada`), precisamos de um agendame
 
 1.  Vá em **System → Scheduler** e clique em `+`.
 
-2.  **Name:** `Agendamento_Backup`.
+2.  **Name:** `Sched-Bk-Mail`.
 
 3.  **Start Time:** `03:00:00`.
 
