@@ -11,17 +11,17 @@ Antes de automatizar, o `MikroTik` precisa ter permissão para enviar e-mails.
 
 2. Preencha os campos conforme seu provedor (Ex: `Gmail`):
 
-    -    **Server**: `smtp.gmail.com`
+    -    **Server:** `smtp.gmail.com`
 
-    -    **Port**: `587`
+    -    **Port:** `587`
 
-    -    **Start TLS**: `yes`
+    -    **Start TLS:** `yes`
 
-    -    **From**: `seu-email@gmail.com`
+    -    **From:** `seu-email@gmail.com`
 
-    -    **User**: `seu-email@gmail.com`
+    -    **User:** `seu-email@gmail.com`
 
-    -    **Password**: `sua_senha_de_aplicativo` (No Gmail, use "Senhas de App").
+    -    **Password:** `senha_de_aplicativo` (No Gmail, use "Senhas de App").
 
 * * * * *
 
@@ -68,13 +68,13 @@ Este script gera o backup (`.rsc`) e envia por *e-mail* com o status completo: *
 
 1. Vá em **System → Scripts**, clique em `+`.
     
-    -   **Name**: `Bk-Mail`
+    -   **Name:** `Bk-Mail`
 
-    -   **Policy**:`read`, `write`, `policy`, `test`, `sensitive`, `password` e `ftp`.
+    -   **Policy:**`read`, `write`, `policy`, `test`, `sensitive`, `password` e `ftp`.
 
-    -   **Comment**: Backup MikroTik: Export .rsc via E-mail.
+    -   **Comment:** Backup MikroTik: Export .rsc via E-mail.
 
-    -   **Source**: cole o seguinte script:
+    -   **Source:** cole o seguinte script:
 
 ```
 # ------------------------------------------------------------------------------
@@ -155,7 +155,7 @@ Para que o script rode sozinho (ex: `toda madrugada`), precisamos de um agendame
 
 1.  Vá em **System → Scheduler** e clique em `+`.
 
-    -   **Comment¨: Backup MikroTik: Export .rsc via E-mail.
+    -   **Commen:t** Backup MikroTik: Export .rsc via E-mail.
 
     -   **Name:** `Sched-Bk-Mail`.
 
