@@ -1,6 +1,9 @@
-# 💾 Guia Definitivo de Backup: MikroTik (RouterOS v7)
+💾 Guia Definitivo de Backup: MikroTik (RouterOS v7)
+====================================================
 
 Este guia cobre as três formas essenciais de garantir a segurança da sua configuração: Backup Binário, Exportação via Terminal e Automação com envio por E-mail.
+
+* * * * * 
 
 📧 1. Configurando o Servidor de E-mail
 ----------------------------------------
