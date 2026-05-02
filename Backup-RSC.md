@@ -66,15 +66,15 @@ O arquivo aparecerá na lista `Files` pronto para **DOWNLOAD**.
 
 Este script gera o backup (`.rsc`) e envia por *e-mail* com o status completo: **IP (WAN/PPPoE), Uptime formatado, Modelo da RB e Versão**.
 
-1. Vá em **System → Scripts**, clique em `+`, nomeie como: **Bk-Mail**.
+1. Vá em **System → Scripts**, clique em `+`.
+    
+    -   **Name**: `Bk-Mail`
 
-> [!IMPORTANT] 
->
-> **Configuração de Permissões (Policies):** Antes de salvar, você **deve** marcar as seguintes permissões na aba **Policy**:
+    -   **Policy**:`read`, `write`, `policy`, `test`, `sensitive`, `password` e `ftp`.
 
--   `read`, `write`, `policy`, `test`, `sensitive`, `password` e `ftp`.
+    -   **Comment**: Backup MikroTik: Export .rsc via E-mail.
 
-2. No campo **Source**, cole o seguinte script:
+    -   **Source**: cole o seguinte script:
 
 ```
 # ------------------------------------------------------------------------------
@@ -163,11 +163,11 @@ Para que o script rode sozinho (ex: `toda madrugada`), precisamos de um agendame
 
 5.  **On Event:** Digite o nome exato do script: `Bk-Mail`.
 
-6.  **Permissões (Policies)** Diferente de outros scripts, o de backup exige acesso a dados sensíveis. Na aba **Policy**, você **deve** marcar as seguintes caixas:
+6.  **Permissões (Policies)** Você **deve** marcar as seguintes caixas:
 
     -   `read`, `write`, `policy`, `test`
 
-    -   `sensitive` (Obrigatório para exportar senhas e configurações)
+    -   `sensitive` (*Obrigatório para exportar senhas e configurações*)
 
     -   `ftp` e `password`
 
