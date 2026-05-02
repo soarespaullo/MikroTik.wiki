@@ -3,6 +3,8 @@
 
 O controle de usuários permite definir quem pode configurar o roteador e quais alterações cada pessoa pode realizar, além de proteger o equipamento contra acessos não autorizados.
 
+* * * * *
+
 🪜 1. Criando um Novo Usuário
 -----------------------------
 
