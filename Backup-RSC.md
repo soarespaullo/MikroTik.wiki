@@ -155,15 +155,17 @@ Para que o script rode sozinho (ex: `toda madrugada`), precisamos de um agendame
 
 1.  Vá em **System → Scheduler** e clique em `+`.
 
-2.  **Name:** `Sched-Bk-Mail`.
+    -   **Comment¨: Backup MikroTik: Export .rsc via E-mail.
 
-3.  **Start Time:** `03:00:00`.
+    -   **Name:** `Sched-Bk-Mail`.
 
-4.  **Interval:** `1d 00:00:00` (Executa uma vez por dia).
+    -   **Start Time:** `03:00:00`.
 
-5.  **On Event:** Digite o nome exato do script: `Bk-Mail`.
+    -   **Interval:** `1d 00:00:00` (Executa uma vez por dia).
 
-6.  **Permissões (Policies)** Você **deve** marcar as seguintes caixas:
+    -   **On Event:** Digite o nome exato do script: `Bk-Mail`.
+
+    -   **Permissões (Policies)** Você **deve** marcar as seguintes caixas:
 
     -   `read`, `write`, `policy`, `test`
 
