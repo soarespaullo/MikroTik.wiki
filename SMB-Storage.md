@@ -187,8 +187,6 @@ Como você já configurou o [**Passo 5**](https://github.com/soarespaullo/MikroT
 
 2.  Digite o comando: `/file add name=usb1-part1/NOME_DA_PASTA type=directory` *(Substitua `usb1-part1` pelo nome do seu slot e escolha o nome da pasta).*
 
-
-
 > [!CAUTION] 
 >
 > O protocolo **SMB** consome processamento (`CPU`). Evite transferir arquivos gigantescos enquanto o roteador estiver sob carga pesada de tráfego, para não afetar a performance da internet.
