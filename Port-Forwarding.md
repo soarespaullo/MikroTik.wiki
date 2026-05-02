@@ -1,8 +1,12 @@
-### 📖 Guia: Port Forwarding (Redirecionamento de Portas)
+📖 Guia: Port Forwarding (Redirecionamento de Portas)
+=====================================================
 
 O redirecionamento de portas permite que um serviço hospedado na sua rede interna (como um `servidor web`, `câmera` ou `sistema`) seja acessado externamente através do `IP` da sua `WAN`.
 
-#### 🛠️ Configuração Passo a Passo
+* * * * *
+
+🛠️ Configuração Passo a Passo
+-----------------------------
 
 Neste exemplo, vamos redirecionar o tráfego HTTPS (porta **443**) para o servidor interno com o IP **10.220.0.100**.
 
@@ -38,7 +42,8 @@ Neste exemplo, vamos redirecionar o tráfego HTTPS (porta **443**) para o servid
 
 * * * * *
 
-### 🛡️ Boas Práticas de Segurança
+🛡️ Boas Práticas de Segurança
+-----------------------------
 
 Ao abrir a porta `443 (HTTPS)`, seu dispositivo ficará exposto à internet. Considere estas proteções:
 
@@ -61,7 +66,8 @@ O MikroTik receberá a conexão na **8443** e fará a entrega silenciosa para a 
 
 * * * * *
 
-### 🔍 Como testar?
+🔍 Como testar?
+---------------
 
 1.  Certifique-se de que o serviço no IP `10.220.0.100` está ativo e aceitando conexões na porta `443`.
 
