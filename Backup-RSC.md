@@ -155,7 +155,7 @@ Para que o script rode sozinho (ex: `toda madrugada`), precisamos de um agendame
 
 1.  Vá em **System → Scheduler** e clique em `+`.
 
-    -   **Commen:t** Backup MikroTik: Export .rsc via E-mail.
+    -   **Comment:** Backup MikroTik: Export .rsc via E-mail.
 
     -   **Name:** `Sched-Bk-Mail`.
 
