@@ -1,17 +1,19 @@
-# 📝 Guia: Análise e Gerenciamento de Logs
+📝 Guia: Análise e Gerenciamento de Logs
+========================================
 
 Os logs são os "olhos" do administrador de rede. No MikroTik, quase todos os eventos importantes são registrados aqui, mas sem organização, as informações críticas podem se perder em meio ao ruído.
 
----
+* * * * * 
 
-## 🔍 Onde Visualizar os Logs
+🔍 Onde Visualizar os Logs
+--------------------------
 
 No Winbox, acesse a janela **Log** no menu lateral esquerdo. Por padrão, o RouterOS armazena os logs na memória RAM (eles são apagados se o roteador for reiniciado).
 
----
+🛠️ Configurando Tópicos de Log (System Logging)
+-----------------------------------------------
 
-## 🛠️ Configurando Tópicos de Log (System Logging)
-Você pode personalizar o que o MikroTik deve registrar e onde deve salvar. Acesse: **System > Logging**.
+Você pode personalizar o que o `MikroTik` deve registrar e onde deve salvar. Acesse: **System → Logging**.
 
 ### 1. Criar um Filtro Customizado
 Se você deseja monitorar apenas eventos de **PPPoE** e **Scripts**:
@@ -27,9 +29,10 @@ Se você deseja monitorar apenas eventos de **PPPoE** e **Scripts**:
 * `account`: Registra quem logou no roteador.
 * `script`: Mensagens geradas pelos seus scripts customizados.
 
----
+* * * * * 
 
-## 🚨 Interpretando Erros Comuns
+🚨 Interpretando Erros Comuns
+-----------------------------
 
 | Mensagem de Log | O que significa? |
 | :--- | :--- |
@@ -38,11 +41,11 @@ Se você deseja monitorar apenas eventos de **PPPoE** e **Scripts**:
 | `system,error,critical: login failure for user admin` | **Alerta!** Alguém está tentando invadir seu roteador via Brute Force. |
 | `interface,info: ether1 link down` | Cabo desconectado ou falha física na porta. |
 
----
 
-## 🤖 Enviando Logs para o Telegram via Script
+🤖 Enviando Logs para o Telegram via Script
+-------------------------------------------
 
-Você pode criar um script que monitora o log e te avisa no Telegram quando algo específico acontece.
+Você pode criar um script que monitora o `log` e te avisa no `Telegram` quando algo específico acontece.
 
 **Exemplo de lógica para o Terminal:**
 ```
@@ -52,11 +55,12 @@ Você pode criar um script que monitora o log e te avisa no Telegram quando algo
 }
 ```
 
-## 💾 Salvando Logs no Disco
+💾 Salvando Logs no Disco
+-------------------------
 
 Para evitar perder o histórico após uma queda de energia:
 
-1. Vá em **System > Logging > Actions**.
+1. Vá em **System → Logging → Actions**.
 
 2. Clique duas vezes em `disk`.
 
@@ -64,6 +68,6 @@ Para evitar perder o histórico após uma queda de energia:
 
 4. Em **Rules**, altere a `Action` do tópico desejado de `memory` para `disk`.
 
-## 💡 Dica de Especialista: O Prefixo
-
-Ao criar scripts, use o comando `:log info "TEXTO"` ou `:log error "TEXTO"`. Isso facilita muito a filtragem na Wiki ou no Terminal para saber se sua automação está funcionando corretamente.
+> [!TIP]
+>
+> Ao criar scripts, use o comando `:log info "TEXTO"` ou `:log error "TEXTO"`. Isso facilita muito a filtragem na Wiki ou no Terminal para saber se sua automação está funcionando corretamente.
