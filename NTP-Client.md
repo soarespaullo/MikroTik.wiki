@@ -3,6 +3,8 @@
 
 O MikroTik não possui uma **bateria interna** para manter a hora após ser desligado. Por isso, ele precisa consultar servidores na internet toda vez que inicia para sincronizar o relógio.
 
+* * * * *
+
 🪜 1. Configurando o Fuso Horário
 ---------------------------------
 
