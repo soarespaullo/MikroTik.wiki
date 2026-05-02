@@ -165,13 +165,7 @@ Para que o script rode sozinho (ex: `toda madrugada`), precisamos de um agendame
 
     -   **On Event:** Digite o nome exato do script: `Bk-Mail`.
 
-    -   **Permissões (Policies)** Você **deve** marcar as seguintes caixas:
-
-    -   `read`, `write`, `policy`, `test`
-
-    -   `sensitive` (*Obrigatório para exportar senhas e configurações*)
-
-    -   `ftp` e `password`
+    -   **Policy:** `read`, `write`, `policy`, `test`, `sensitive`, `ftp` e `password`
 
 > [!CAUTION]
 >
