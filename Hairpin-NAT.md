@@ -1,12 +1,15 @@
-### 📖 Guia: Hairpin NAT (Acesso Interno via DDNS/IP Público)
+📖 Guia: Hairpin NAT (Acesso Interno via DDNS/IP Público)
+=========================================================
 
 #### O Problema
 
 Quando você tenta acessar o seu **IP Externo** (ou **DDNS**) estando dentro da rede local, o pacote chega ao roteador, mas "**se perde**" na hora de voltar para o seu computador, fazendo a conexão falhar. O `Hairpin NAT` corrige esse redirecionamento interno.
 
-#### 🛠️ Configuração Passo a Passo
+* * * * * 
 
-1.  Acesse **IP > Firewall** e vá na aba **NAT**.
+🛠️ Configuração Passo a Passo
+-----------------------------
+1.  Acesse **IP → Firewall** e vá na aba **NAT**.
 
 2.  Clique no botão `+` e preencha na aba **General**:
 
@@ -20,7 +23,7 @@ Quando você tenta acessar o seu **IP Externo** (ou **DDNS**) estando dentro da 
 
     -   **Dst. Port:** *(Veja as opções abaixo)*
 
-#### 🎯 Opção A: Para uma porta específica
+🎯 Opção A: Para uma porta específica
 
 Se quiser aplicar a regra apenas a um serviço (ex: HTTPS):
 
@@ -28,7 +31,7 @@ Se quiser aplicar a regra apenas a um serviço (ex: HTTPS):
 
 -   **Comment:** `Hairpin NAT - Acesso Interno HTTPS`
 
-#### 🎯 Opção B: Para múltiplas portas (Recomendado)
+🎯 Opção B: Para múltiplas portas (Recomendado)
 
 Se você tem várias portas (`80, 443, 2222`) para o mesmo servidor:
 
