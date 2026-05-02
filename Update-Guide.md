@@ -8,7 +8,9 @@ Manter o MikroTik atualizado protege contra vulnerabilidades e melhora o desempe
 🏗️ 1. Entendendo os Canais (Channels)
 --------------------------------------
 
-Antes de clicar em atualizar, você deve escolher a "estrada" que o seu roteador vai seguir:
+> [!NOTE]
+>
+> Antes de clicar em atualizar, você deve escolher a "`estrada`" que o seu roteador vai seguir:
 
 -   **Long Term:** Foco total em estabilidade. Recomendado para empresas e roteadores de borda.
 
