@@ -3,6 +3,8 @@
 
 O RoMON cria uma rede de gerenciamento independente do protocolo IP. Com ele ativado, você consegue "enxergar" e acessar via Winbox qualquer MikroTik da sua rede que também tenha o RoMON ativo, mesmo que ele não tenha IP configurado ou esteja em outra sub-rede.
 
+* * * * *
+
 🪜 1. Ativando o RoMON
 ----------------------
 
