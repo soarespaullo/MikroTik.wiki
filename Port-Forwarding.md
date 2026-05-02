@@ -10,7 +10,7 @@ O redirecionamento de portas permite que um serviço hospedado na sua rede inter
 
 Neste exemplo, vamos redirecionar o tráfego HTTPS (porta **443**) para o servidor interno com o IP **10.220.0.100**.
 
-1.  No Winbox, acesse o menu **IP > Firewall**.
+1.  No Winbox, acesse o menu **IP → Firewall**.
 
 2.  Vá até a aba **NAT** e clique no botão `+`.
 
