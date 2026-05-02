@@ -79,7 +79,7 @@ Para evitar que o Winbox fique aberto por esquecimento, configure o tempo de exp
 ❓ Por que usar usuários diferentes?
 -----------------------------------
 
--   **Logs de Auditoria:** No menu **System > Logs**, você verá exatamente qual usuário fez cada alteração.
+-   **Logs de Auditoria:** No menu **System → Logs**, você verá exatamente qual usuário fez cada alteração.
 
 -   **Segurança:** O **Inactive Timeout** garante que ninguém mexa no seu Winbox se você se ausentar da mesa e esquecer a tela aberta.
 
