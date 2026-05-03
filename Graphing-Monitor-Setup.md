@@ -35,7 +35,9 @@ O **Graphing** permite que você visualize o histórico de consumo de tráfego, 
 
 -   **Porta personalizada (ex: 8080):** `http://10.220.0.1:8080/graphs`
 
--   *Nota: Certifique-se de que o serviço `www` está habilitado, caso contrário os gráficos não carregarão.*
+> [!NOTE]
+> 
+> Certifique-se de que o serviço `WWW` está habilitado, caso contrário os gráficos não carregarão.
 
 
 > [!TIP]
