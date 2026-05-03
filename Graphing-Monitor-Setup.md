@@ -42,4 +42,4 @@ O **Graphing** permite que você visualize o histórico de consumo de tráfego, 
 
 > [!TIP]
 >
-> Os gráficos são salvos na `RAM` por padrão. Se a `RB` reiniciar, o histórico é limpo. Se quiser salvar no disco, marque a opção **Store on Disks** em **Graphing Settings**.
+> Os gráficos são salvos na `RAM` por padrão. Se a `RB` reiniciar, o histórico é limpo. Se quiser salvar no disco, marque a opção **Store on Disks**.
