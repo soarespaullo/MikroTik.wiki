@@ -15,7 +15,7 @@ O **Graphing** permite que você visualize o histórico de consumo de tráfego, 
 
     -   Em **Interface**, selecione a que deseja monitorar (ex: `ether1` ou `all`).
 
-    -   Em **Allow Address**, você pode restringir quem vê os gráficos (ex: `10.220.0.0/24`) ou deixar `0.0.0.0/0` para todos na rede.
+    -   Em **Allow Address**, você pode restringir quem vê os gráficos para um IP específico (ex: `10.220.0.100/32`) ou para uma faixa de rede (ex: `10.220.0.0/24`).
 
 2.  **Habilitar Gráficos de Recursos (CPU/RAM/Disco):**
 
