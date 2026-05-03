@@ -25,7 +25,7 @@ O **Graphing** permite que você visualize o histórico de consumo de tráfego, 
 
 3.  **Como visualizar:**
 
-    -   Abra o seu navegador e digite o IP da sua RB seguido de `/graphs` (Ex: `[http://192.168.88.1/graphs](http://192.168.88.1/graphs)`).
+    -   Abra o seu navegador e digite o `IP` da sua `RB` seguido de `/graphs` (Ex: `http://10.220.0.1/graphs`).
 
 > [!IMPORTANT]
 >
