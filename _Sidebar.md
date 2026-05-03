@@ -41,6 +41,8 @@
 * 🆙 [Atualização do Sistema](Update-Guide)
 * ⏰ [Ajuste de Hora (NTP)](NTP-Client)
 * 🕵️ [RoMON (Acesso Indireto)](RoMON-Setup)
+* 📈 [Graphing (Monitoramento Web)](Graphing-Monitor-Setup)
+* 🐕 [Watchdog (Auto-Reboot)](Watchdo-Setup)
 
 ---
 
