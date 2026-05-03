@@ -29,7 +29,7 @@ O **Graphing** permite que você visualize o histórico de consumo de tráfego, 
 
 > [!IMPORTANT]
 >
-> Se você alterou a porta padrão do serviço **WWW** (em `IP → Services`), você deve incluí-la no endereço de acesso.
+> Se você alterou a porta padrão do serviço **WWW** (em [**IP → Services**](https://github.com/soarespaullo/MikroTik/wiki/Service-Hardening)), você deve incluí-la no endereço de acesso.
 
 -   **Porta padrão (80):** `http://10.220.0.1/graphs`
 
