@@ -42,7 +42,7 @@
 * ⏰ [Ajuste de Hora (NTP)](NTP-Client)
 * 🕵️ [RoMON (Acesso Indireto)](RoMON-Setup)
 * 📈 [Graphing (Monitoramento Web)](Graphing-Monitor-Setup)
-* 🐕 [Watchdog (Auto-Reboot)](Watchdo-Setup)
+* 🐕 [Watchdog (Auto-Reboot)](Watchdog-Auto-Reboot)
 
 ---
 
