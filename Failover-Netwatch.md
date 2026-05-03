@@ -113,7 +113,7 @@ Para um monitoramento preciso, recomendamos utilizar os `IPs` dos **Root Servers
 🛡️ 5. Configuração de NAT (Masquerade)
 ---------------------------------------
 
-1.  Acesse **IP → Firewall > Aba NAT**.
+1.  Acesse **IP → Firewall → Aba NAT**.
 
 2.  Certifique-se de que existem as duas regras de saída para a **PAPELART**:
 
