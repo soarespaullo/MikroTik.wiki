@@ -5,30 +5,26 @@ O **Watchdog** é um recurso de segurança que força a reinicialização do `Mi
 
 * * * * * 
 
-**Passo a Passo da Configuração:**
+**Como configurar:**
 
-1.  **Acesse o Menu:**
+1.  **Acessar o Menu:**
 
     -   No Winbox, vá em **System** → **Watchdog**.
 
-2.  **Configurar o Monitoramento de IP (Watch Address):**
+2.  **Habilitar o Temporizador de Hardware:**
 
-    -   Insira um IP externo estável, como o DNS do Google: `8.8.8.8`.
+    -   Na aba **Watchdog**, certifique-se de que a opção **Watchdog Timer** esteja marcada.
 
-    -   **Funcionamento:** Se a RB parar de receber resposta de ping deste IP, ela entenderá que o link caiu ou o sistema travou e reiniciará automaticamente.
+    -   **Funcionamento:** Esta função monitora o processador. Se o software travar, o hardware forçará o reboot.
 
-3.  **Habilitar o Temporizador (Watchdog Timer):**
+3.  **Configurar Monitoramento de Conectividade:**
 
-    -   Certifique-se de que esta opção esteja **marcada**.
+    -   Clique na aba **Ping Watchdog**.
 
-    -   **Importância:** Ela monitora o "batimento" do processador para detectar travamentos de software.
+    -   No campo **Watch Address**, insira um IP externo estável (ex: `8.8.8.8`).
 
-4.  **Atraso após o Boot (Ping Start After Boot):**
+    -   **Funcionamento:** Se a RB parar de receber resposta de ping deste IP, ela reiniciará automaticamente.
 
-    -   Define quanto tempo a RB espera após ligar para começar a monitorar o IP.
+4.  **Ajustar o Tempo de Espera Inicial:**
 
-    -   **Configuração sugerida:** `00:05:00` (5 minutos), para garantir que os links de internet subam completamente antes do primeiro teste.
-
-5.  **Envio de Supout (Auto Send Supout):**
-
-    -   Recomendado deixar **desmarcado** para evitar o preenchimento desnecessário do armazenamento da RB, a menos que esteja diagnosticando erros críticos.
+    -   Ainda na aba **Ping Watchdog**, defina o **Ping Start After Boot** (recomendado: `00:05:00`).
